@@ -1,0 +1,26 @@
+{
+  "gpu": {
+    "NVIDIA": {
+      "RTX 40": 40,
+      "RTX 30": 30,
+      "RTX 20": 20
+    },
+    "AMD": {
+      "RX 7000": 7000,
+      "RX 6000": 6000,
+      "RX 5000": 5000
+    }
+  },
+  "cpu": {
+    "Intel": {
+      "Intel 14th Gen": 14,
+      "Intel 13th Gen": 13,
+      "Intel 12th Gen": 12
+    },
+    "AMD": {
+      "AMD Ryzen 9000 Series": 9000,
+      "AMD Ryzen 7000 Series": 7000,
+      "AMD Ryzen 5000 Series": 5000
+    }
+  }
+}

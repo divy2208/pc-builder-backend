@@ -1,0 +1,5575 @@
+[
+  {
+    "Name": "ROG MAXIMUS Z790 FORMULA",
+    "Socket": "LGA 1700",
+    "Chipset": "Z790",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 192,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x4",
+        "Count": 4
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 5,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "10GbE",
+    "Wi-Fi": "Wi-Fi 7",
+    "Bluetooth": "5.3",
+    "Power Phases": 20,
+    "Audio Codec": "ROG SupremeFX ALC4082",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 64990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ROG STRIX Z790-E GAMING WIFI",
+    "Socket": "LGA 1700",
+    "Chipset": "Z790",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 192,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x4",
+        "Count": 4
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 5,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 2,
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.2",
+    "Power Phases": 18,
+    "Audio Codec": "Realtek ALC4080",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 49990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME Z790-A WIFI",
+    "Socket": "LGA 1700",
+    "Chipset": "Z790",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 192,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 3
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16",
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 4,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 3,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 16,
+    "Audio Codec": "Realtek S1220A",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 34990,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI MAG Z790 TOMAHAWK WIFI",
+    "Socket": "LGA 1700",
+    "Chipset": "Z790",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 192,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 4,
+    "SATA Ports": 7,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 3,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 16,
+    "Audio Codec": "Realtek ALC4080",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 28990,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE Z790 AORUS ELITE AX",
+    "Socket": "LGA 1700",
+    "Chipset": "Z790",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 192,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x16",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 4,
+    "SATA Ports": 6,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 16,
+    "Audio Codec": "Realtek ALC1220-VB",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 26990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS TUF GAMING B760-PLUS WIFI",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 192,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 12,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 20490,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO B760-P WIFI DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 3
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 10,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 16490,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B660 AORUS MASTER DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16",
+      "PCIe Gen3 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 6,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.2"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6",
+    "Bluetooth": "5.2",
+    "Power Phases": 16,
+    "Audio Codec": "Realtek ALC1220-VB",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 21990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B760M PRO RS/D4 WIFI",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x1",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 13990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME B660-PLUS D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16",
+      "PCIe Gen3 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 11990,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H610M-G DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 6490,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK H770 PRO RS",
+    "Socket": "LGA 1700",
+    "Chipset": "H770",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 192,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 4,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 11,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B760M DS3H AX DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.2"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 12490,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS TUF GAMING H770-PRO WIFI D4",
+    "Socket": "LGA 1700",
+    "Chipset": "H770",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6",
+    "Bluetooth": "5.2",
+    "Power Phases": 10,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 19990,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE H610M S2H DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DVI-D",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC887",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 6290,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME H610M-E D4-CSM",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 7490,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO B760M-P DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 11490,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK Z690 PRO RS",
+    "Socket": "LGA 1700",
+    "Chipset": "Z690",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16",
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 4,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 13,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 17990,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE H770M D3H DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H770",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.2"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC892",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME B660M-A WIFI D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6",
+    "Bluetooth": "5.2",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 13490,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H770-P WIFI DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H770",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 3.2 Gen1 Type-A": 3,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 10,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK H610M-HDV/M.2",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 6990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME B760M-A WIFI D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 14990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B760M PG RIPTIDE WIFI",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 192,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 10,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 15990,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H610M-B DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 6190,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE H770 GAMING X AX",
+    "Socket": "LGA 1700",
+    "Chipset": "H770",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 192,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.2"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 12,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 16990,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO B760M-A WIFI DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.2",
+    "Power Phases": 7,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 15490,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME H770-PLUS D4",
+    "Socket": "LGA 1700",
+    "Chipset": "H770",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 10,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 15990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B760M-HDV/M.2",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "D-Sub"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 10990,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B760M DS3H DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "D-Sub"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 10490,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME B760-PLUS D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 13490,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H610M-E DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 5990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B760M-H/M.2",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 96,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 2,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B760M GAMING DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "D-Sub"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC887",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 9990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME B760M-K D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 10490,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO Z690-A DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "Z690",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16",
+      "PCIe Gen3 x16"
+    ],
+    "M.2 Slots": 4,
+    "SATA Ports": 6,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 14,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 18990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK H610M-HDV/M.2+",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2024,
+    "price": 7290,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B760M K DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 2,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "D-Sub"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 9490,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS TUF GAMING B760M-PLUS WIFI D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6",
+    "Bluetooth": "5.2",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 17490,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI MAG Z690 TOMAHAWK WIFI DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "Z690",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 3
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16"
+    ],
+    "M.2 Slots": 4,
+    "SATA Ports": 6,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 3,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.2",
+    "Power Phases": 16,
+    "Audio Codec": "Realtek ALC1220",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 24990,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE H610M H DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC887",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 6190,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK Z690 STEEL LEGEND WIFI DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "Z690",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 3
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16",
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 5,
+    "SATA Ports": 6,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2x2 Type-C": 1,
+        "USB 3.2 Gen2 Type-A": 4,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.2",
+    "Power Phases": 14,
+    "Audio Codec": "Realtek ALC1220",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 22990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME H610M-K D4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 6990,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE Z690 UD DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "Z690",
+    "Form Factor": "ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "5.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen5 x16",
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 6,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 3,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 10,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 17990,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO B660M-E DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 8990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B660M-ITX/ac",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Mini-ITX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "Wi-Fi 6",
+    "Bluetooth": "4.2",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 12990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME B660M-K D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 9990,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO B660M-G DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 9490,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE H610I DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Mini-ITX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 2,
+    "Expansion Slots": [],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 10990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B760M-HDV/M.2 D5",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 96,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 2,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "D-Sub"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME B660M-A WIFI D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6",
+    "Bluetooth": "5.2",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 13490,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H610M-B DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 6190,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B660M DS3H AX DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6",
+    "Bluetooth": "5.2",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 12990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B760M-ITX/D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Mini-ITX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK H610M-ITX/ac",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Mini-ITX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 2,
+    "Expansion Slots": [],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "Wi-Fi 5",
+    "Bluetooth": "4.2",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 9990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME H610I-PLUS D4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Mini-ITX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 2,
+    "Expansion Slots": [],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 10490,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H610M-EC",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B760I AORUS PRO DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Mini-ITX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.2"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 17990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS TUF GAMING B660M-PLUS WIFI D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6",
+    "Bluetooth": "5.2",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 15990,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI MAG B660M MORTAR WIFI DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1",
+      "PCIe x4"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 2,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6",
+    "Bluetooth": "5.2",
+    "Power Phases": 12,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 17990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B660M PRO RS DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.2"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2021,
+    "price": 10990,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE H610M H DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC887",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 6190,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B660I AORUS PRO DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Mini-ITX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6",
+    "Bluetooth": "5.2",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC4080",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 16990,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H610I-D4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Mini-ITX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 2,
+    "Expansion Slots": [],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B760M-HVS",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 96,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 2,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME B760M-K D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 10490,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B760M H DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 2,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "D-Sub"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC887",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 9490,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME H610M-A D4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 7990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B760M-ITX/D5",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Mini-ITX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR5",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 96,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 2,
+    "Expansion Slots": [],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H610M-G DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 6490,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME B760M-A D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 3,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 12490,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK H610M-HDV/M.2 R2.0",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 7190,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B660M GAMING DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "D-Sub"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC887",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 10990,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H610M-B DDR4 V2",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B760M-ITX/D4",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Mini-ITX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 2,
+    "Expansion Slots": [],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.4"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME H610M-A D4-CSM",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 8490,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO B660M-E DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 8990,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE H610M K DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 2,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "D-Sub"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 6490,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME B760M-K D4-CSM",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 10990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B660M-HDV",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 2,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 8990,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H610M-G DDR4 V2",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B760I AORUS PRO DDR4 AX",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Mini-ITX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 2,
+    "Expansion Slots": [],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.2"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-C": 1,
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 8,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B660M DS3H DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 10490,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO B660M-A DDR4",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 7,
+    "Audio Codec": "Realtek ALC887",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 11990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK H610M-HDV/M.2 SE",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 6790,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME H610M-D D4-CSM",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 7990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK B760M-H/M.2 DDR4 R2.0",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 2,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 2
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2024,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME H610M-K D4-CSM",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 7290,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H610M-G DDR4-CSM",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE B760M DS3H AX DDR4 V2",
+    "Socket": "LGA 1700",
+    "Chipset": "B760",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen",
+      "Intel 14th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 4,
+    "Max RAM Capacity (GB)": 128,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "DisplayPort 1.2"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen2 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "2.5GbE",
+    "Wi-Fi": "Wi-Fi 6E",
+    "Bluetooth": "5.3",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": true,
+    "TPM Header": true,
+    "Release Year": 2024,
+    "price": 12990,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASROCK H610M-HDV/M.2 R3.0",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA",
+      "DVI-D"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2024,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "MSI PRO H610M-B DDR4-CSM",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": null,
+    "currency": "INR"
+  },
+  {
+    "Name": "ASUS PRIME B660M-K D4-CSM",
+    "Socket": "LGA 1700",
+    "Chipset": "B660",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 1
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 2,
+    "SATA Ports": 4,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "VGA"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 6,
+    "Audio Codec": "Realtek ALC897",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2023,
+    "price": 10490,
+    "currency": "INR"
+  },
+  {
+    "Name": "GIGABYTE H610M DS2",
+    "Socket": "LGA 1700",
+    "Chipset": "H610",
+    "Form Factor": "Micro-ATX",
+    "Supported CPU Generations": [
+      "Intel 12th Gen",
+      "Intel 13th Gen"
+    ],
+    "RAM Type": "DDR4",
+    "RAM Slots": 2,
+    "Max RAM Capacity (GB)": 64,
+    "PCIe Slots": [
+      {
+        "Version": "4.0",
+        "Type": "x16",
+        "Count": 1
+      },
+      {
+        "Version": "3.0",
+        "Type": "x1",
+        "Count": 2
+      }
+    ],
+    "Supported GPUs": [
+      "PCIe Gen4 x16"
+    ],
+    "M.2 Slots": 1,
+    "SATA Ports": 2,
+    "Expansion Slots": [
+      "PCIe x1"
+    ],
+    "Integrated Graphics Output": [
+      "HDMI 2.1",
+      "D-Sub"
+    ],
+    "USB Ports": {
+      "Rear": {
+        "USB 3.2 Gen1 Type-A": 2,
+        "USB 2.0": 4
+      },
+      "Front Header": {
+        "USB 3.2 Gen1": 1,
+        "USB 2.0": 2
+      }
+    },
+    "Ethernet": "1GbE",
+    "Wi-Fi": "\u2014",
+    "Bluetooth": "\u2014",
+    "Power Phases": 5,
+    "Audio Codec": "Realtek ALC887",
+    "BIOS": "UEFI AMI",
+    "RGB Header": false,
+    "TPM Header": true,
+    "Release Year": 2022,
+    "price": 5990,
+    "currency": "INR"
+  }
+]
