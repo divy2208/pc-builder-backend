@@ -16,9 +16,22 @@ const getTopCabinet = require('./cabinetFilter.js');
 const app = express();
 
 const PORT = process.env.PORT || 3001;
+const allowedOrigins = [
+  'https://pc-builder-frontend.pages.dev',
+  'https://www.pcbuildguru.com',
+  'http://localhost:3000' // for local development
+];
 
-app.use(cors({ origin: 'https://pcbuildguru.com' }));
-
+app.use(cors({
+  origin: function (origin, callback) {
+    // Allow requests with no origin (like mobile apps or curl)
+    if (!origin || allowedOrigins.includes(origin)) {
+      callback(null, true);
+    } else {
+      callback(new Error('Not allowed by CORS'));
+    }
+  }
+}));
 
 app.use(express.json());
 
