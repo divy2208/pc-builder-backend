@@ -17,7 +17,7 @@ const app = express();
 
 const PORT = process.env.PORT || 3001;
 
-app.use(cors({ origin: '*' }));
+app.use(cors({ origin: 'https://pcbuildguru.com' }));
 
 
 app.use(express.json());
