@@ -17,15 +17,8 @@ const app = express();
 
 const PORT = process.env.PORT || 3001;
 
-app.use(cors({
-    origin: [
-        'https://pcbuildguru.com', // your production frontend
-        'http://localhost:3000',
-        'https://pc-builder-frontend.pages.dev/'   // allow local frontend during dev
-    ],
-    methods: ['GET', 'POST'],
-    credentials: true
-}));
+app.use(cors({ origin: '*' }));
+
 
 app.use(express.json());
 
