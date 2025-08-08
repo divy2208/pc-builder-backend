@@ -20,7 +20,8 @@ const PORT = process.env.PORT || 3001;
 app.use(cors({
     origin: [
         'https://pcbuildguru.com', // your production frontend
-        'http://localhost:3000'    // allow local frontend during dev
+        'http://localhost:3000',
+        'https://pc-builder-frontend.pages.dev/'   // allow local frontend during dev
     ],
     methods: ['GET', 'POST'],
     credentials: true
@@ -230,6 +231,6 @@ app.post('/api/generate-build', (req, res) => {
 
 });
 
-app.listen(PORT, () => {
-    console.log(`[SERVER] PC Builder backend running at http://localhost:${PORT}`);
+app.listen(PORT, '0.0.0.0', () => {
+    console.log(`[SERVER] PC Builder backend running at http://0.0.0.0:${PORT} (Render ready)`);
 });
