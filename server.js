@@ -12,6 +12,19 @@ const getTopPSU = require('./psuFilter.js');
 const getTopCabinet = require('./cabinetFilter.js');
 
 
+// Example imports (adjust paths as per your backend folder structure)
+const cpuData = require('./cpu_db.json');
+const mbdData = require('./mbd_db.json');
+const ramData = require('./ram_db.json');
+const ssdData = require('./ssd_db.json');
+const hddData = require('./hdds.json');
+const psuData = require('./psu_db.json');
+const coolerData = require('./cooler_db.json');
+const cabinetData = require('./cabinet_db.json');
+const gpuData = require('./gpu_db.json');
+
+
+
 
 const app = express();
 
@@ -239,4 +252,122 @@ app.post('/api/generate-build', (req, res) => {
 
 app.listen(PORT, '0.0.0.0', () => {
     console.log(`[SERVER] PC Builder backend running at http://0.0.0.0:${PORT} (Render ready)`);
+});
+
+
+
+// Path param version
+// Accept /api/components/:type
+app.get('/api/components/:type', (req, res) => {
+  handleComponentsRequest(req.params.type, res);
+});
+
+// Accept /api/components?type=cpu
+app.get('/api/components', (req, res) => {
+  handleComponentsRequest(req.query.type, res);
+});
+
+function handleComponentsRequest(type, res) {
+  if (!type) {
+    return res.status(400).json({ error: 'Missing type' });
+  }
+
+  const processData = (data, nameKey, priceKey, prefix) =>
+    data
+      .filter(item => item[priceKey] != null)
+      .map((item, i) => ({
+        id: `${prefix}-${i}`,
+        name: item[nameKey],
+        price: item[priceKey]
+      }));
+
+  let data;
+  switch (type.toLowerCase()) {
+    case 'cpu':
+      data = processData(cpuData, 'Processor', 'price', 'cpu');
+      break;
+    case 'motherboard':
+      data = processData(mbdData, 'Name', 'price', 'mbd');
+      break;
+    case 'gpu':
+      data = processData(gpuData, 'Name', 'price', 'gpu');
+      break;
+    case 'ram':
+      data = processData(ramData, 'Name', 'price', 'ram');
+      break;
+    case 'ssd':
+      data = processData(ssdData, 'Name', 'Price', 'ssd');
+      break;
+    case 'hdd':
+      data = processData(hddData, 'Name', 'PriceINR', 'hdd');
+      break;
+    case 'psu':
+      data = processData(psuData, 'Name', 'Price', 'psu');
+      break;
+    case 'cooler':
+      data = processData(coolerData, 'Name', 'price', 'cooler');
+      break;
+    case 'cabinet':
+      data = processData(cabinetData, 'name', 'price', 'cab');
+      break;
+    default:
+      return res.status(400).json({ error: 'Invalid part type' });
+  }
+
+  res.json(data);
+}
+
+
+
+
+
+
+
+//To get all details of a specific component
+app.post('/api/component-details', (req, res) => {
+  const { type, ids } = req.body;
+  if (!type || !Array.isArray(ids)) {
+    return res.status(400).json({ error: 'Invalid request body' });
+  }
+
+  const findData = (data, prefix) => {
+    return data
+      .map((item, i) => ({ ...item, id: `${prefix}-${i}` }))
+      .filter(item => ids.includes(item.id));
+  };
+
+  let result;
+  switch (type) {
+    case 'cpu':
+      result = findData(cpuData, 'cpu');
+      break;
+    case 'motherboard':
+      result = findData(mbdData, 'mbd');
+      break;
+    case 'gpu':
+      result = findData(gpuData, 'gpu');
+      break;
+    case 'ram':
+      result = findData(ramData, 'ram');
+      break;
+    case 'ssd':
+      result = findData(ssdData, 'ssd');
+      break;
+    case 'hdd':
+      result = findData(hddData, 'hdd');
+      break;
+    case 'psu':
+      result = findData(psuData, 'psu');
+      break;
+    case 'cooler':
+      result = findData(coolerData, 'cooler');
+      break;
+    case 'cabinet':
+      result = findData(cabinetData, 'cab');
+      break;
+    default:
+      return res.status(400).json({ error: 'Invalid part type' });
+  }
+
+  res.json(result);
 });
