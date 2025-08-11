@@ -27,7 +27,7 @@ function getTopSSD(useCase, budget) {
         return (
             price <= maxSsdBudget &&
             capacity >= 512 &&
-            capacity <= 2048 &&
+            capacity <= 4096 &&
             gen >= 4
         );
     });

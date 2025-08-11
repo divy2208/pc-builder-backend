@@ -4,6 +4,19 @@ const proportionRules = require('./proportion.json');
 
 const proportionFlex = 5; // percentage flexibility
 
+// --- ADDITION: Chipset priority rules based on CPU family ---
+const chipsetPriorities = {
+    "Ryzen 9": ["X670E", "X670"],
+    "i9": ["Z790"],
+    "Ryzen 7": ["X670", "B650E", "B650"],
+    "i7": ["Z790", "B760"],
+    "Ryzen 5": ["B650E", "B650", "A620"],
+    "i5": ["B760", "H770"],
+    "Ryzen 3": ["A620", "B650"],
+    "i3": ["B760", "H610"]
+};
+// --- END ADDITION ---
+
 function getBudget(useCase, totalBudget) {
     const mbdProportion = proportionRules[useCase]?.Motherboard || proportionRules["Default"].Motherboard;
     const mbdBudget = Math.round(totalBudget * mbdProportion);
@@ -43,6 +56,37 @@ function filterMotherboardsForCPU(cpu, brand, mbdPool) {
     );
 
     console.log(` → Matching Boards after Socket, Gen, RAM Type: ${matchingBoards.length}`);
+
+    // --- ADDITION: Optional chipset filter logic ---
+    const preferredChipsets = chipsetPriorities[cpuFamily];
+    if (preferredChipsets && matchingBoards.length > 0) {
+        console.log(` → CPU Family: ${cpuFamily} → Applying preferred chipsets: [${preferredChipsets.join(', ')}]`);
+        const priorityFilteredBoards = matchingBoards.filter(mbd => preferredChipsets.includes(mbd.Chipset));
+
+        if (priorityFilteredBoards.length > 0) {
+            console.log(` → Found ${priorityFilteredBoards.length} boards with preferred chipsets.`);
+            matchingBoards = priorityFilteredBoards; // List B becomes the new list
+        } else {
+            console.log(` → No boards found with preferred chipsets. Continuing with original list.`);
+        }
+    }
+    // --- END ADDITION ---
+
+    // --- NEW ADDITION: Optional RGB Header filter logic ---
+    if (matchingBoards.length > 0) {
+        console.log(` → Applying optional filter for RGB Header.`);
+        const rgbFilteredBoards = matchingBoards.filter(mbd => mbd["RGB Header"] === true);
+
+        if (rgbFilteredBoards.length > 0) {
+            console.log(` → Found ${rgbFilteredBoards.length} boards with an RGB Header. Refining list.`);
+            matchingBoards = rgbFilteredBoards; // List B is the new list
+        } else {
+            console.log(` → No boards with an RGB Header found. Continuing with the current list.`);
+        }
+    }
+    // --- END NEW ADDITION ---
+
+
 
     matchingBoards.sort((a, b) => (a.price || 0) - (b.price || 0));
 

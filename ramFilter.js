@@ -69,6 +69,19 @@ function getTopRAM(useCase, totalBudget, cpu, mbd) {
         return null;
     }
 
+    // --- NEW ADDITION: Filter for the highest capacity first ---
+    // Find the highest capacity available in our compatible list
+    const maxCapacityInList = Math.max(...compatibleRAMs.map(ram => ram.TotalKitCapacityGB));
+    console.log(` → Highest available capacity in budget: ${maxCapacityInList}GB.`);
+
+    // Create "List B" containing only RAM kits with that highest capacity
+    const highestCapacityRAMs = compatibleRAMs.filter(ram => ram.TotalKitCapacityGB === maxCapacityInList);
+    
+    // Replace "List A" with "List B" for the final selection step
+    compatibleRAMs = highestCapacityRAMs;
+    console.log(` → Refined list to ${compatibleRAMs.length} kit(s) with the highest capacity.`);
+    // --- END NEW ADDITION ---
+
     // Sort by CAS latency (lower is better)
     compatibleRAMs.sort((a, b) => a.CASLatency - b.CASLatency);
 
