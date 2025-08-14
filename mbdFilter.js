@@ -58,6 +58,7 @@ function filterMotherboardsForCPU(cpu, brand, mbdPool) {
     console.log(` → Matching Boards after Socket, Gen, RAM Type: ${matchingBoards.length}`);
 
     // --- ADDITION: Optional chipset filter logic ---
+    const cpuFamily = cpu.family;
     const preferredChipsets = chipsetPriorities[cpuFamily];
     if (preferredChipsets && matchingBoards.length > 0) {
         console.log(` → CPU Family: ${cpuFamily} → Applying preferred chipsets: [${preferredChipsets.join(', ')}]`);

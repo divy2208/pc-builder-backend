@@ -48,6 +48,47 @@ app.use(cors({
 
 app.use(express.json());
 
+
+// Place this entire function in server.js
+function generateBuildInsights(build, preferences) {
+    const insights = [];
+    const useCase = preferences.useCase;
+
+    // --- 1. Top-Level Insight based on Use Case ---
+    if (useCase.includes('Gaming')) insights.push('🚀 **Gaming Powerhouse:** Optimized for a high-performance gaming experience.');
+    else if (useCase.includes('Streaming') || useCase.includes('Content Creation')) insights.push('🎬 **Creator Ready:** A powerhouse for streaming and content creation.');
+    else if (useCase.includes('Workstation') || useCase.includes('AI')) insights.push('🧠 **Workstation Grade:** Built for heavy computational workloads and AI/ML tasks.');
+    else if (useCase.includes('Video Editing')) insights.push('🎥 **Editing Suite:** Excellent for smooth, high-resolution video editing and rendering.');
+    else insights.push(' balanced all-around performance build.');
+
+
+    // --- 2. CPU Insights ---
+    if (build.CPU?.['Overclocking Available']) insights.push('⚙️ **Overclocking Ready:** The unlocked CPU allows for tweaking to squeeze out maximum performance.');
+    if (build.CPU?.Cores >= 16) insights.push(`✅ **Mega-Tasking CPU:** Handles demanding applications with its extremely high ${build.CPU.Cores}-core count.`);
+    else if (build.CPU?.Cores >= 8) insights.push(`✅ **High Core Count:** The ${build.CPU.Cores}-core CPU is great for heavy multitasking and demanding games.`);
+    
+    // --- 3. GPU Insights ---
+    if (build.GPU?.VRAM_GB >= 16) insights.push(`✅ **Massive VRAM:** Renders ultra-high resolution textures and complex scenes easily with ${build.GPU.VRAM_GB}GB of VRAM.`);
+    else if (build.GPU?.VRAM_GB >= 10) insights.push(`✅ **Generous VRAM:** The ${build.GPU.VRAM_GB}GB of VRAM is ideal for 1440p and entry-level 4K gaming.`);
+
+    // --- 4. RAM & Storage Insights ---
+    if (build.RAM?.TotalKitCapacityGB >= 64) insights.push(`✅ **Massive RAM:** Includes ${build.RAM.TotalKitCapacityGB}GB of RAM, perfect for professional-grade video editing or running virtual machines.`);
+    else if (build.RAM?.TotalKitCapacityGB >= 32) insights.push(`✅ **Ample RAM:** The ${build.RAM.TotalKitCapacityGB}GB of RAM ensures smooth performance in demanding applications and games.`);
+    if (build.SSD?.Gen >= 5) insights.push('⚡️ **Next-Gen Speed:** Features a cutting-edge Gen 5 NVMe SSD for the fastest possible load times.');
+    else if (build.SSD?.Gen >= 4) insights.push('⚡️ **Blazing-Fast Storage:** The Gen 4 NVMe SSD ensures rapid system startup and game loading.');
+
+    // --- 5. Motherboard & Platform Insights ---
+    if (build.Motherboard?.Socket === 'AM5' || build.Motherboard?.['RAM Type'] === 'DDR5') insights.push('✅ **Future-Proof Platform:** Built on a modern platform with DDR5 memory, ensuring a great upgrade path for years to come.');
+    if (preferences.mustHaveFeatures?.includes('Thunderbolt Port') && build.Motherboard?.['USB Ports']?.Rear?.['Thunderbolt 4 Type-C']) insights.push('✅ **Thunderbolt Equipped:** Includes a high-speed Thunderbolt 4 port as requested.');
+    if (preferences.wirelessNeeds?.includes('Wi-Fi') && build.Motherboard?.['Wifi Enabled']) insights.push('✅ **Wireless Ready:** Comes with built-in Wi-Fi & Bluetooth for convenient connectivity.');
+
+    // --- 6. Cooling & Cabinet Insights ---
+    if (build.Cooler?.Type === 'Liquid') insights.push('💧 **Liquid Cooled:** A liquid AIO cooler ensures the CPU stays cool under heavy, sustained loads.');
+    if (build.Cabinet?.specifications?.front_panel_ports?.includes('USB-C')) insights.push('✅ **Modern Connectivity:** The case features a convenient front-panel USB-C port.');
+
+    return insights;
+}
+
 app.post('/api/generate-build', (req, res) => {
     console.log('\n[SERVER] Received request at /api/generate-build');
 
@@ -208,6 +249,11 @@ app.post('/api/generate-build', (req, res) => {
         console.log("-------------------------------------------------------\n");
     });
 
+    // --- NEW: Generate insights for this specific build ---
+    const insights = generateBuildInsights(
+        { CPU: b.cpu, GPU: b.gpu, Motherboard: b.mbd, RAM: b.ram, SSD: b.ssd }, 
+        preferences
+    );
 
 
     // Final response with completed builds
@@ -235,6 +281,7 @@ app.post('/api/generate-build', (req, res) => {
         PSU: b.psu || null,
         Cabinet: b.cabinet || null,
         TotalPrice: totalPrice,
+        Insights: insights, // --- NEW: Attach the insights to the response ---
         };
     });
 
