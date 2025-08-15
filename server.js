@@ -249,12 +249,7 @@ app.post('/api/generate-build', (req, res) => {
         console.log("-------------------------------------------------------\n");
     });
 
-    // --- NEW: Generate insights for this specific build ---
-    const insights = generateBuildInsights(
-        { CPU: b.cpu, GPU: b.gpu, Motherboard: b.mbd, RAM: b.ram, SSD: b.ssd }, 
-        preferences
-    );
-
+    
 
     // Final response with completed builds
     const completedBuilds = builds
@@ -270,19 +265,27 @@ app.post('/api/generate-build', (req, res) => {
         (b.psu?.price || 0) +
         (b.cabinet?.price || 0);
 
+        // --- NEW: Generate insights for this specific build ---
+    const insights = generateBuildInsights(
+        { CPU: b.cpu, GPU: b.gpu, Motherboard: b.mbd, RAM: b.ram, SSD: b.ssd }, 
+        preferences
+    );
+
+
         return {
-        BrandCombo: b.brandCombo,
-        CPU: b.cpu || null,
-        GPU: b.gpu || null,
-        Motherboard: b.mbd || null,
-        RAM: b.ram || null,
-        SSD: b.ssd || null,
-        Cooler: b.cooler || null,
-        PSU: b.psu || null,
-        Cabinet: b.cabinet || null,
-        TotalPrice: totalPrice,
-        Insights: insights, // --- NEW: Attach the insights to the response ---
+          BrandCombo: b.brandCombo,
+          CPU: b.cpu ? { ...b.cpu, link: b.cpu.link || null } : null,
+          GPU: b.gpu ? { ...b.gpu, link: b.gpu.link || null } : null,
+          Motherboard: b.mbd ? { ...b.mbd, link: b.mbd.link || null } : null,
+          RAM: b.ram ? { ...b.ram, link: b.ram.link || null } : null,
+          SSD: b.ssd ? { ...b.ssd, link: b.ssd.link || null } : null,
+          Cooler: b.cooler ? { ...b.cooler, link: b.cooler.link || null } : null,
+          PSU: b.psu ? { ...b.psu, link: b.psu.link || null } : null,
+          Cabinet: b.cabinet ? { ...b.cabinet, link: b.cabinet.link || null } : null,
+          TotalPrice: totalPrice,
+          Insights: insights,
         };
+
     });
 
     if (completedBuilds.length === 0) {

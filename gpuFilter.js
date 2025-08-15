@@ -34,11 +34,11 @@ function getTopGPUsByBrand(useCase, totalBudget) {
 
     const nvidiaGpu = gpuPool
         .filter(gpu => gpu.Brand === "NVIDIA")
-        .sort((a, b) => (b["geekbench_multicore"] || 0) - (a["geekbench_multicore"] || 0))[0];
+        .sort((a, b) => (b["geekbench_opencl"] || 0) - (a["geekbench_opencl"] || 0))[0];
 
     const amdGpu = gpuPool
         .filter(gpu => gpu.Brand === "AMD")
-        .sort((a, b) => (b["geekbench_multicore"] || 0) - (a["geekbench_multicore"] || 0))[0];
+        .sort((a, b) => (b["geekbench_opencl"] || 0) - (a["geekbench_opencl"] || 0))[0];
 
     console.log(` → Selected NVIDIA GPU: ${nvidiaGpu?.Name || "None Found"}`);
     console.log(` → Selected AMD GPU: ${amdGpu?.Name || "None Found"}`);

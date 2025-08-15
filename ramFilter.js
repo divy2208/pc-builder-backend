@@ -35,7 +35,7 @@ function getTopRAM(useCase, totalBudget, cpu, mbd) {
     console.log(` → Max RAM Slots: ${maxSlots}`);
     console.log(` → Max RAM Capacity: ${maxCapacity} GB`);
 
-    const compatibleRAMs = [];
+    let compatibleRAMs = [];
 
     for (const ram of ramDB) {
         const {
@@ -50,16 +50,17 @@ function getTopRAM(useCase, totalBudget, cpu, mbd) {
 
         let failReason = '';
 
-        if (price > maxRamBudget) failReason = '💸 Price too high';
+        if (price < 1000 || price > maxRamBudget) {
+            failReason = '💸 Price out of range';
+        }
         else if (Type !== ramType) failReason = '❌ RAM Type mismatch';
         else if (KitModules > maxSlots) failReason = '🔌 Too many modules';
         else if (TotalKitCapacityGB > maxCapacity) failReason = '🧠 Too much capacity';
         else if (SpeedMHz < cpuFreqMHz) failReason = '🐢 Speed below CPU capability';
 
         if (failReason) {
-            console.log(` ✖️ Rejected: ${Name} → ₹${price} | ${failReason}`);
+            continue;
         } else {
-            console.log(` ✔️ Accepted: ${Name} → ₹${price} | CAS: ${CASLatency}, Speed: ${SpeedMHz}MHz`);
             compatibleRAMs.push(ram);
         }
     }

@@ -2,18 +2,18 @@
 const motherboardList = require('./mbd_db.json');
 const proportionRules = require('./proportion.json');
 
-const proportionFlex = 5; // percentage flexibility
+const proportionFlex = 50; // percentage flexibility
 
 // --- ADDITION: Chipset priority rules based on CPU family ---
 const chipsetPriorities = {
-    "Ryzen 9": ["X670E", "X670"],
+    "Ryzen 9": ["X670E"],
     "i9": ["Z790"],
-    "Ryzen 7": ["X670", "B650E", "B650"],
-    "i7": ["Z790", "B760"],
-    "Ryzen 5": ["B650E", "B650", "A620"],
-    "i5": ["B760", "H770"],
-    "Ryzen 3": ["A620", "B650"],
-    "i3": ["B760", "H610"]
+    "Ryzen 7": ["X670"],
+    "i7": ["Z790"],
+    "Ryzen 5": ["B650E"],
+    "i5": ["B760"],
+    "Ryzen 3": ["A620"],
+    "i3": ["B760"]
 };
 // --- END ADDITION ---
 
@@ -107,6 +107,7 @@ function filterMotherboardsForCPU(cpu, brand, mbdPool) {
  * Main export: get compatible motherboards for both Intel and AMD
  */
 function getTopMotherboardsByBrand(useCase, totalBudget, intelCpu, amdCpu) {
+
     console.log(`\n=== MBD FILTER STAGE for ${useCase.toUpperCase()} ===`);
 
     const { maxBudget } = getBudget(useCase, totalBudget);
@@ -114,9 +115,24 @@ function getTopMotherboardsByBrand(useCase, totalBudget, intelCpu, amdCpu) {
 
     console.log(` → Found ${eligibleMbd.length} eligible motherboards in budget.`);
 
-    const intelMbd = filterMotherboardsForCPU(intelCpu, "Intel", eligibleMbd);
-    const amdMbd = filterMotherboardsForCPU(amdCpu, "AMD", eligibleMbd);
+    let intelMbd = null;
+    let amdMbd = null;
 
+    // Only search for an Intel motherboard IF an Intel CPU was found
+    if (intelCpu) {
+        intelMbd = filterMotherboardsForCPU(intelCpu, "Intel", eligibleMbd);
+    }
+
+    // Only search for an AMD motherboard IF an AMD CPU was found
+    if (amdCpu) {
+        amdMbd = filterMotherboardsForCPU(amdCpu, "AMD", eligibleMbd);
+    }
+
+    if (!intelMbd && !amdMbd) {
+        console.warn(" ⚠️ No suitable motherboards found for either Intel or AMD.");
+        return null;
+    }
+    console.log(`\n=== MBD FILTER RESULTS ===`);
     return { intelMbd, amdMbd };
 }
 
