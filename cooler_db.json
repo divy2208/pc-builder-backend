@@ -1,1056 +1,1585 @@
 [
-  {
-    "Name": "Noctua NH-D15 chromax.black",
-    "manufacturer": "Noctua",
-    "type": "Air Cooler",
-    "price": 8999,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA2066", "LGA2011-3", "LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 165, "width": 150, "depth": 161},
-        "weight_g": 1320,
-        "material": "Copper (base and heat-pipes), Aluminium (fins), Soldered joints & Nickel plating",
-        "heatpipes": 6
-      },
-      "fan": {
-        "model": "NF-A15 HS-PWM chromax.black",
-        "quantity": 2,
-        "size_mm": 140,
-        "bearing": "SSO2",
-        "max_rotational_speed_rpm": 1500,
-        "max_airflow_cfm": 82.5,
-        "max_acoustical_noise_db": 24.6,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 220},
-      "warranty": "6 years"
+    {
+        "Name": "Noctua NH-D15 chromax.black",
+        "manufacturer": "Noctua",
+        "type": "Air Cooler",
+        "price": 8999,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA2066",
+                    "LGA2011-3",
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 165,
+                    "width": 150,
+                    "depth": 161
+                },
+                "weight_g": 1320,
+                "material": "Copper (base and heat-pipes), Aluminium (fins), Soldered joints & Nickel plating",
+                "heatpipes": 6
+            },
+            "fan": {
+                "model": "NF-A15 HS-PWM chromax.black",
+                "quantity": 2,
+                "size_mm": 140,
+                "bearing": "SSO2",
+                "max_rotational_speed_rpm": 1500,
+                "max_airflow_cfm": 82.5,
+                "max_acoustical_noise_db": 24.6,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 220
+            },
+            "warranty": "6 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "DeepCool AK620",
+        "manufacturer": "Deepcool",
+        "type": "Air Cooler",
+        "price": 5499,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA2066",
+                    "LGA2011-3",
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 160,
+                    "width": 129,
+                    "depth": 138
+                },
+                "weight_g": 1456,
+                "material": "Copper (base and heat-pipes), Aluminium (fins)",
+                "heatpipes": 6
+            },
+            "fan": {
+                "model": "FK120",
+                "quantity": 2,
+                "size_mm": 120,
+                "bearing": "Fluid Dynamic Bearing",
+                "max_rotational_speed_rpm": 1850,
+                "max_airflow_cfm": 68.99,
+                "max_acoustical_noise_db": 28.0,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 260
+            },
+            "warranty": "3 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Cooler Master Hyper 212 Black Edition",
+        "manufacturer": "Cooler Master",
+        "type": "Air Cooler",
+        "price": 3999,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 158.8,
+                    "width": 123,
+                    "depth": 77
+                },
+                "weight_g": 840,
+                "material": "Copper (heat-pipes), Aluminium (fins)",
+                "heatpipes": 4
+            },
+            "fan": {
+                "model": "Silencio FP120",
+                "quantity": 1,
+                "size_mm": 120,
+                "bearing": "Loop Dynamic Bearing",
+                "max_rotational_speed_rpm": 2000,
+                "max_airflow_cfm": 42.0,
+                "max_acoustical_noise_db": 26.0,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 150
+            },
+            "warranty": "2 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Corsair iCUE H150i ELITE CAPELLIX XT",
+        "manufacturer": "Corsair",
+        "type": "Liquid Cooler",
+        "price": 18499,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4",
+                    "sTRX4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27,
+                    "width": 397,
+                    "depth": 120
+                },
+                "weight_g": 1100,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "AF120 RGB ELITE",
+                "quantity": 3,
+                "size_mm": 120,
+                "bearing": "Fluid Dynamic Bearing",
+                "max_rotational_speed_rpm": 2100,
+                "max_airflow_cfm": 65.57,
+                "max_acoustical_noise_db": 34.1,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": null
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Noctua NH-U12A chromax.black",
+        "manufacturer": "Noctua",
+        "type": "Air Cooler",
+        "price": 9999,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 158,
+                    "width": 125,
+                    "depth": 112
+                },
+                "weight_g": 1220,
+                "material": "Copper (base and heat-pipes), Aluminium (fins)",
+                "heatpipes": 7
+            },
+            "fan": {
+                "model": "NF-A12x25 PWM chromax.black",
+                "quantity": 2,
+                "size_mm": 120,
+                "bearing": "SSO2",
+                "max_rotational_speed_rpm": 2000,
+                "max_airflow_cfm": 60.09,
+                "max_acoustical_noise_db": 22.6,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 169
+            },
+            "warranty": "6 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "DeepCool LS720 SE",
+        "manufacturer": "Deepcool",
+        "type": "Liquid Cooler",
+        "price": 10500,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27,
+                    "width": 402,
+                    "depth": 120
+                },
+                "weight_g": 1607,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "FC120",
+                "quantity": 3,
+                "size_mm": 120,
+                "bearing": "Fluid Dynamic Bearing",
+                "max_rotational_speed_rpm": 2250,
+                "max_airflow_cfm": 85.85,
+                "max_acoustical_noise_db": 32.9,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 300
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Cooler Master MasterLiquid 360 Atmos",
+        "manufacturer": "Cooler Master",
+        "type": "Liquid Cooler",
+        "price": 13500,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27.2,
+                    "width": 394,
+                    "depth": 119.6
+                },
+                "weight_g": null,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "SickleFlow Edge 120 ARGB",
+                "quantity": 3,
+                "size_mm": 120,
+                "bearing": "Rifle Bearing",
+                "max_rotational_speed_rpm": 2500,
+                "max_airflow_cfm": 70.7,
+                "max_acoustical_noise_db": 27.2,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": null
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "DeepCool AG400",
+        "manufacturer": "Deepcool",
+        "type": "Air Cooler",
+        "price": 1850,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 150,
+                    "width": 125,
+                    "depth": 92
+                },
+                "weight_g": 614,
+                "material": "Copper (heat-pipes), Aluminium (fins)",
+                "heatpipes": 4
+            },
+            "fan": {
+                "model": "Standard",
+                "quantity": 1,
+                "size_mm": 120,
+                "bearing": "Hydro Bearing",
+                "max_rotational_speed_rpm": 2000,
+                "max_airflow_cfm": 75.89,
+                "max_acoustical_noise_db": 31.6,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 220
+            },
+            "warranty": "1 year"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Corsair A115",
+        "manufacturer": "Corsair",
+        "type": "Air Cooler",
+        "price": 8500,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 164.8,
+                    "width": 153,
+                    "depth": 155
+                },
+                "weight_g": 1590,
+                "material": "Copper (base and heat-pipes), Aluminium (fins)",
+                "heatpipes": 6
+            },
+            "fan": {
+                "model": "AF140 ELITE",
+                "quantity": 2,
+                "size_mm": 140,
+                "bearing": "Fluid Dynamic Bearing",
+                "max_rotational_speed_rpm": 1600,
+                "max_airflow_cfm": 84.5,
+                "max_acoustical_noise_db": 33.9,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 270
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "DeepCool AK400",
+        "manufacturer": "Deepcool",
+        "type": "Air Cooler",
+        "price": 2499,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 155,
+                    "width": 127,
+                    "depth": 97
+                },
+                "weight_g": 661,
+                "material": "Copper (heat-pipes), Aluminium (fins)",
+                "heatpipes": 4
+            },
+            "fan": {
+                "model": "FC120P",
+                "quantity": 1,
+                "size_mm": 120,
+                "bearing": "Fluid Dynamic Bearing",
+                "max_rotational_speed_rpm": 1850,
+                "max_airflow_cfm": 66.47,
+                "max_acoustical_noise_db": 29.0,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 220
+            },
+            "warranty": "3 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Cooler Master MasterLiquid 240L Core ARGB",
+        "manufacturer": "Cooler Master",
+        "type": "Liquid Cooler",
+        "price": 6499,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27.2,
+                    "width": 277,
+                    "depth": 119.6
+                },
+                "weight_g": null,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "120mm ARGB Fan",
+                "quantity": 2,
+                "size_mm": 120,
+                "bearing": "Rifle Bearing",
+                "max_rotational_speed_rpm": 1750,
+                "max_airflow_cfm": 71.93,
+                "max_acoustical_noise_db": 27.2,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": null
+            },
+            "warranty": "3 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Corsair iCUE H100i RGB ELITE",
+        "manufacturer": "Corsair",
+        "type": "Liquid Cooler",
+        "price": 11500,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27,
+                    "width": 277,
+                    "depth": 120
+                },
+                "weight_g": 910,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "AF120 ELITE",
+                "quantity": 2,
+                "size_mm": 120,
+                "bearing": "Fluid Dynamic Bearing",
+                "max_rotational_speed_rpm": 1850,
+                "max_airflow_cfm": 59.1,
+                "max_acoustical_noise_db": 31.5,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": null
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Noctua NH-D15S chromax.black",
+        "manufacturer": "Noctua",
+        "type": "Air Cooler",
+        "price": 9499,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 160,
+                    "width": 150,
+                    "depth": 135
+                },
+                "weight_g": 1150,
+                "material": "Copper (base and heat-pipes), Aluminium (fins)",
+                "heatpipes": 6
+            },
+            "fan": {
+                "model": "NF-A15 HS-PWM chromax.black",
+                "quantity": 1,
+                "size_mm": 140,
+                "bearing": "SSO2",
+                "max_rotational_speed_rpm": 1500,
+                "max_airflow_cfm": 82.5,
+                "max_acoustical_noise_db": 24.6,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 220
+            },
+            "warranty": "6 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "DeepCool Assassin IV",
+        "manufacturer": "Deepcool",
+        "type": "Air Cooler",
+        "price": 8200,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA2066",
+                    "LGA2011-3",
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 164,
+                    "width": 144,
+                    "depth": 147
+                },
+                "weight_g": 1575,
+                "material": "Copper (base and heat-pipes), Aluminium (fins)",
+                "heatpipes": 7
+            },
+            "fan": {
+                "model": "Custom",
+                "quantity": 2,
+                "size_mm": "120 & 140",
+                "bearing": "Fluid Dynamic Bearing",
+                "max_rotational_speed_rpm": 1700,
+                "max_airflow_cfm": 79.1,
+                "max_acoustical_noise_db": 29.3,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 280
+            },
+            "warranty": "6 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Corsair iCUE H170i ELITE LCD XT",
+        "manufacturer": "Corsair",
+        "type": "Liquid Cooler",
+        "price": 28999,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4",
+                    "sTRX4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27,
+                    "width": 457,
+                    "depth": 140
+                },
+                "weight_g": 1950,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "AF140 RGB ELITE",
+                "quantity": 3,
+                "size_mm": 140,
+                "bearing": "Fluid Dynamic Bearing",
+                "max_rotational_speed_rpm": 1700,
+                "max_airflow_cfm": 89.0,
+                "max_acoustical_noise_db": 33.8,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": null
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Cooler Master Hyper 622 Halo",
+        "manufacturer": "Cooler Master",
+        "type": "Air Cooler",
+        "price": 5200,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 157,
+                    "width": 125,
+                    "depth": 137
+                },
+                "weight_g": 1200,
+                "material": "Copper (heat-pipes), Aluminium (fins)",
+                "heatpipes": 6
+            },
+            "fan": {
+                "model": "Halo\u00b2 120",
+                "quantity": 2,
+                "size_mm": 120,
+                "bearing": "Rifle Bearing",
+                "max_rotational_speed_rpm": 2050,
+                "max_airflow_cfm": 51.88,
+                "max_acoustical_noise_db": 27.0,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 250
+            },
+            "warranty": "3 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Noctua NH-P1",
+        "manufacturer": "Noctua",
+        "type": "Air Cooler",
+        "price": 10500,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 158,
+                    "width": 154,
+                    "depth": 152
+                },
+                "weight_g": 1180,
+                "material": "Copper (base and heat-pipes), Aluminium (fins)",
+                "heatpipes": 6
+            },
+            "fan": {
+                "model": null,
+                "quantity": 0,
+                "size_mm": null,
+                "bearing": null,
+                "max_rotational_speed_rpm": 0,
+                "max_airflow_cfm": 0,
+                "max_acoustical_noise_db": 0,
+                "connector": null
+            },
+            "performance": {
+                "tdp_rating_w": 125
+            },
+            "warranty": "6 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "DeepCool LT520",
+        "manufacturer": "Deepcool",
+        "type": "Liquid Cooler",
+        "price": 9500,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA2066",
+                    "LGA2011-3",
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4",
+                    "sTRX4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27,
+                    "width": 282,
+                    "depth": 120
+                },
+                "weight_g": 1504,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "FK120",
+                "quantity": 2,
+                "size_mm": 120,
+                "bearing": "Fluid Dynamic Bearing",
+                "max_rotational_speed_rpm": 2250,
+                "max_airflow_cfm": 85.85,
+                "max_acoustical_noise_db": 32.9,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 280
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Cooler Master MasterLiquid 280 Mirror ARGB",
+        "manufacturer": "Cooler Master",
+        "type": "Liquid Cooler",
+        "price": 10999,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27.2,
+                    "width": 314,
+                    "depth": 140
+                },
+                "weight_g": null,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "SickleFlow 140 ARGB",
+                "quantity": 2,
+                "size_mm": 140,
+                "bearing": "Rifle Bearing",
+                "max_rotational_speed_rpm": 1800,
+                "max_airflow_cfm": 62.0,
+                "max_acoustical_noise_db": 27.0,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": null
+            },
+            "warranty": "3 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Cooler Master Hyper 212 EVO V2",
+        "manufacturer": "Cooler Master",
+        "type": "Air Cooler",
+        "price": 3499,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 155,
+                    "width": 120,
+                    "depth": 80
+                },
+                "weight_g": 760,
+                "material": "Copper (heat-pipes), Aluminium (fins)",
+                "heatpipes": 4
+            },
+            "fan": {
+                "model": "SickleFlow 120 V2",
+                "quantity": 1,
+                "size_mm": 120,
+                "bearing": "Rifle Bearing",
+                "max_rotational_speed_rpm": 1800,
+                "max_airflow_cfm": 62.0,
+                "max_acoustical_noise_db": 27.0,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 180
+            },
+            "warranty": "2 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Noctua NH-U9S chromax.black",
+        "manufacturer": "Noctua",
+        "type": "Air Cooler",
+        "price": 6499,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 125,
+                    "width": 95,
+                    "depth": 95
+                },
+                "weight_g": 618,
+                "material": "Copper (base and heat-pipes), Aluminium (fins)",
+                "heatpipes": 5
+            },
+            "fan": {
+                "model": "NF-A9 PWM chromax.black",
+                "quantity": 1,
+                "size_mm": 92,
+                "bearing": "SSO2",
+                "max_rotational_speed_rpm": 2000,
+                "max_airflow_cfm": 46.44,
+                "max_acoustical_noise_db": 22.8,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 140
+            },
+            "warranty": "6 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "DeepCool LE520",
+        "manufacturer": "Deepcool",
+        "type": "Liquid Cooler",
+        "price": 6200,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27,
+                    "width": 282,
+                    "depth": 120
+                },
+                "weight_g": 1238,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "ARGB Fan",
+                "quantity": 2,
+                "size_mm": 120,
+                "bearing": "Hydro Bearing",
+                "max_rotational_speed_rpm": 2250,
+                "max_airflow_cfm": 85.85,
+                "max_acoustical_noise_db": 32.9,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 220
+            },
+            "warranty": "3 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Corsair iCUE H115i ELITE CAPELLIX XT",
+        "manufacturer": "Corsair",
+        "type": "Liquid Cooler",
+        "price": 15999,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27,
+                    "width": 322,
+                    "depth": 137
+                },
+                "weight_g": 1050,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "AF140 RGB ELITE",
+                "quantity": 2,
+                "size_mm": 140,
+                "bearing": "Fluid Dynamic Bearing",
+                "max_rotational_speed_rpm": 1700,
+                "max_airflow_cfm": 89.0,
+                "max_acoustical_noise_db": 33.8,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": null
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Noctua NH-L12S",
+        "manufacturer": "Noctua",
+        "type": "Air Cooler",
+        "price": 5799,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 70,
+                    "width": 128,
+                    "depth": 146
+                },
+                "weight_g": 520,
+                "material": "Copper (base and heat-pipes), Aluminium (fins)",
+                "heatpipes": 4
+            },
+            "fan": {
+                "model": "NF-A12x15 PWM",
+                "quantity": 1,
+                "size_mm": 120,
+                "bearing": "SSO2",
+                "max_rotational_speed_rpm": 1850,
+                "max_airflow_cfm": 55.44,
+                "max_acoustical_noise_db": 23.9,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 140
+            },
+            "warranty": "6 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Cooler Master MasterAir MA624 Stealth",
+        "manufacturer": "Cooler Master",
+        "type": "Air Cooler",
+        "price": 9500,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 160,
+                    "width": 144.9,
+                    "depth": 153.2
+                },
+                "weight_g": 1620,
+                "material": "Copper (base and heat-pipes), Aluminium (fins)",
+                "heatpipes": 6
+            },
+            "fan": {
+                "model": "SickleFlow 140 & SickleFlow 120",
+                "quantity": 2,
+                "size_mm": "140 & 120",
+                "bearing": "Rifle Bearing",
+                "max_rotational_speed_rpm": 1400,
+                "max_airflow_cfm": 67.0,
+                "max_acoustical_noise_db": 27.0,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 250
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "DeepCool LT720",
+        "manufacturer": "Deepcool",
+        "type": "Liquid Cooler",
+        "price": 11800,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA2066",
+                    "LGA2011-3",
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4",
+                    "sTRX4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27,
+                    "width": 402,
+                    "depth": 120
+                },
+                "weight_g": 1856,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "FK120",
+                "quantity": 3,
+                "size_mm": 120,
+                "bearing": "Fluid Dynamic Bearing",
+                "max_rotational_speed_rpm": 2250,
+                "max_airflow_cfm": 85.85,
+                "max_acoustical_noise_db": 32.9,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 300
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Corsair A500 Dual Fan",
+        "manufacturer": "Corsair",
+        "type": "Air Cooler",
+        "price": 7499,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011"
+                ],
+                "amd_sockets": [
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 169,
+                    "width": 144,
+                    "depth": 171
+                },
+                "weight_g": 1460,
+                "material": "Copper (base and heat-pipes), Aluminium (fins)",
+                "heatpipes": 4
+            },
+            "fan": {
+                "model": "ML120",
+                "quantity": 2,
+                "size_mm": 120,
+                "bearing": "Magnetic Levitation",
+                "max_rotational_speed_rpm": 2400,
+                "max_airflow_cfm": 75.0,
+                "max_acoustical_noise_db": 36.0,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 250
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Noctua NH-C14S",
+        "manufacturer": "Noctua",
+        "type": "Air Cooler",
+        "price": 7599,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 115,
+                    "width": 140,
+                    "depth": 163
+                },
+                "weight_g": 1015,
+                "material": "Copper (base and heat-pipes), Aluminium (fins)",
+                "heatpipes": 6
+            },
+            "fan": {
+                "model": "NF-A14 PWM",
+                "quantity": 1,
+                "size_mm": 140,
+                "bearing": "SSO2",
+                "max_rotational_speed_rpm": 1500,
+                "max_airflow_cfm": 82.5,
+                "max_acoustical_noise_db": 24.6,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 180
+            },
+            "warranty": "6 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Cooler Master PL360 Flux",
+        "manufacturer": "Cooler Master",
+        "type": "Liquid Cooler",
+        "price": 16500,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA2066",
+                    "LGA2011-3"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4",
+                    "TR4"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 27.2,
+                    "width": 394,
+                    "depth": 119.6
+                },
+                "weight_g": null,
+                "material": "Aluminium (radiator), Copper (cold plate)",
+                "heatpipes": null
+            },
+            "fan": {
+                "model": "PL-Flux Fan",
+                "quantity": 3,
+                "size_mm": 120,
+                "bearing": "Loop Dynamic Bearing",
+                "max_rotational_speed_rpm": 2300,
+                "max_airflow_cfm": 72.3,
+                "max_acoustical_noise_db": 32.0,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": null
+            },
+            "warranty": "5 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Ant Esports ICE-C612",
+        "manufacturer": "Ant Esports",
+        "type": "Air Cooler",
+        "price": 1599,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4",
+                    "AM3+"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 157,
+                    "width": 124,
+                    "depth": 102
+                },
+                "weight_g": 850,
+                "material": "Copper (heat-pipes), Aluminium (fins)",
+                "heatpipes": 6
+            },
+            "fan": {
+                "model": "120mm ARGB Fan",
+                "quantity": 1,
+                "size_mm": 120,
+                "bearing": "Hydro Bearing",
+                "max_rotational_speed_rpm": 1600,
+                "max_airflow_cfm": 68.2,
+                "max_acoustical_noise_db": 32.0,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 180
+            },
+            "warranty": "3 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Antec A400i",
+        "manufacturer": "Antec",
+        "type": "Air Cooler",
+        "price": 1690,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA775",
+                    "LGA1366"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4",
+                    "AM3+",
+                    "AM2+"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 155,
+                    "width": 125,
+                    "depth": 76
+                },
+                "weight_g": 748,
+                "material": "Copper (heat-pipes), Aluminium (fins)",
+                "heatpipes": 4
+            },
+            "fan": {
+                "model": "120mm RGB Fan",
+                "quantity": 1,
+                "size_mm": 120,
+                "bearing": "Hydraulic Bearing",
+                "max_rotational_speed_rpm": 1800,
+                "max_airflow_cfm": 77.0,
+                "max_acoustical_noise_db": 34.5,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 150
+            },
+            "warranty": "3 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "DeepCool Gammaxx 200T",
+        "manufacturer": "Deepcool",
+        "type": "Air Cooler",
+        "price": 1599,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA775"
+                ],
+                "amd_sockets": [
+                    "AM4",
+                    "AM3+",
+                    "AM2+",
+                    "FM2+",
+                    "FM1"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 131.5,
+                    "width": 128,
+                    "depth": 70.5
+                },
+                "weight_g": 361,
+                "material": "Copper (heat-pipes), Aluminium (fins)",
+                "heatpipes": 2
+            },
+            "fan": {
+                "model": "120mm Blue LED Fan",
+                "quantity": 1,
+                "size_mm": 120,
+                "bearing": "Hydro Bearing",
+                "max_rotational_speed_rpm": 1600,
+                "max_airflow_cfm": 54.25,
+                "max_acoustical_noise_db": 26.1,
+                "connector": "4-pin PWM"
+            },
+            "performance": {
+                "tdp_rating_w": 100
+            },
+            "warranty": "1 year"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Ant Esports ICE-C200 V2",
+        "manufacturer": "Ant Esports",
+        "type": "Air Cooler",
+        "price": 850,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1700",
+                    "LGA1200",
+                    "LGA115x"
+                ],
+                "amd_sockets": [
+                    "AM5",
+                    "AM4",
+                    "AM3+",
+                    "AM2+"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 128,
+                    "width": 108,
+                    "depth": 65
+                },
+                "weight_g": 320,
+                "material": "Copper (heat-pipes), Aluminium (fins)",
+                "heatpipes": 2
+            },
+            "fan": {
+                "model": "120mm Rainbow LED Fan",
+                "quantity": 1,
+                "size_mm": 120,
+                "bearing": "Hydraulic Bearing",
+                "max_rotational_speed_rpm": 1800,
+                "max_airflow_cfm": 42.5,
+                "max_acoustical_noise_db": 28.0,
+                "connector": "3-pin"
+            },
+            "performance": {
+                "tdp_rating_w": 95
+            },
+            "warranty": "2 years"
+        },
+        "link": ""
+    },
+    {
+        "Name": "Antec A30 Pro",
+        "manufacturer": "Antec",
+        "type": "Air Cooler",
+        "price": 865,
+        "currency": "INR",
+        "specifications": {
+            "compatibility": {
+                "intel_sockets": [
+                    "LGA1200",
+                    "LGA115x",
+                    "LGA775"
+                ],
+                "amd_sockets": [
+                    "AM4",
+                    "AM3+",
+                    "AM2+"
+                ]
+            },
+            "heatsink": {
+                "dimensions_mm": {
+                    "height": 130,
+                    "width": 92,
+                    "depth": 50
+                },
+                "weight_g": 280,
+                "material": "Aluminium (fins)",
+                "heatpipes": 2
+            },
+            "fan": {
+                "model": "92mm Blue LED Fan",
+                "quantity": 1,
+                "size_mm": 92,
+                "bearing": "Sleeve Bearing",
+                "max_rotational_speed_rpm": 2000,
+                "max_airflow_cfm": 36.0,
+                "max_acoustical_noise_db": 20.0,
+                "connector": "3-pin"
+            },
+            "performance": {
+                "tdp_rating_w": 95
+            },
+            "warranty": "1 year"
+        },
+        "link": ""
     }
-  },
-  {
-    "Name": "DeepCool AK620",
-    "manufacturer": "Deepcool",
-    "type": "Air Cooler",
-    "price": 5499,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA2066", "LGA2011-3", "LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 160, "width": 129, "depth": 138},
-        "weight_g": 1456,
-        "material": "Copper (base and heat-pipes), Aluminium (fins)",
-        "heatpipes": 6
-      },
-      "fan": {
-        "model": "FK120",
-        "quantity": 2,
-        "size_mm": 120,
-        "bearing": "Fluid Dynamic Bearing",
-        "max_rotational_speed_rpm": 1850,
-        "max_airflow_cfm": 68.99,
-        "max_acoustical_noise_db": 28.0,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 260},
-      "warranty": "3 years"
-    }
-  },
-  {
-    "Name": "Cooler Master Hyper 212 Black Edition",
-    "manufacturer": "Cooler Master",
-    "type": "Air Cooler",
-    "price": 3999,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 158.8, "width": 123, "depth": 77},
-        "weight_g": 840,
-        "material": "Copper (heat-pipes), Aluminium (fins)",
-        "heatpipes": 4
-      },
-      "fan": {
-        "model": "Silencio FP120",
-        "quantity": 1,
-        "size_mm": 120,
-        "bearing": "Loop Dynamic Bearing",
-        "max_rotational_speed_rpm": 2000,
-        "max_airflow_cfm": 42.0,
-        "max_acoustical_noise_db": 26.0,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 150},
-      "warranty": "2 years"
-    }
-  },
-  {
-    "Name": "Corsair iCUE H150i ELITE CAPELLIX XT",
-    "manufacturer": "Corsair",
-    "type": "Liquid Cooler",
-    "price": 18499,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4", "sTRX4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27, "width": 397, "depth": 120},
-        "weight_g": 1100,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "AF120 RGB ELITE",
-        "quantity": 3,
-        "size_mm": 120,
-        "bearing": "Fluid Dynamic Bearing",
-        "max_rotational_speed_rpm": 2100,
-        "max_airflow_cfm": 65.57,
-        "max_acoustical_noise_db": 34.1,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": null},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "Noctua NH-U12A chromax.black",
-    "manufacturer": "Noctua",
-    "type": "Air Cooler",
-    "price": 9999,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 158, "width": 125, "depth": 112},
-        "weight_g": 1220,
-        "material": "Copper (base and heat-pipes), Aluminium (fins)",
-        "heatpipes": 7
-      },
-      "fan": {
-        "model": "NF-A12x25 PWM chromax.black",
-        "quantity": 2,
-        "size_mm": 120,
-        "bearing": "SSO2",
-        "max_rotational_speed_rpm": 2000,
-        "max_airflow_cfm": 60.09,
-        "max_acoustical_noise_db": 22.6,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 169},
-      "warranty": "6 years"
-    }
-  },
-  {
-    "Name": "DeepCool LS720 SE",
-    "manufacturer": "Deepcool",
-    "type": "Liquid Cooler",
-    "price": 10500,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27, "width": 402, "depth": 120},
-        "weight_g": 1607,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "FC120",
-        "quantity": 3,
-        "size_mm": 120,
-        "bearing": "Fluid Dynamic Bearing",
-        "max_rotational_speed_rpm": 2250,
-        "max_airflow_cfm": 85.85,
-        "max_acoustical_noise_db": 32.9,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 300},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "Cooler Master MasterLiquid 360 Atmos",
-    "manufacturer": "Cooler Master",
-    "type": "Liquid Cooler",
-    "price": 13500,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27.2, "width": 394, "depth": 119.6},
-        "weight_g": null,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "SickleFlow Edge 120 ARGB",
-        "quantity": 3,
-        "size_mm": 120,
-        "bearing": "Rifle Bearing",
-        "max_rotational_speed_rpm": 2500,
-        "max_airflow_cfm": 70.7,
-        "max_acoustical_noise_db": 27.2,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": null},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "DeepCool AG400",
-    "manufacturer": "Deepcool",
-    "type": "Air Cooler",
-    "price": 1850,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 150, "width": 125, "depth": 92},
-        "weight_g": 614,
-        "material": "Copper (heat-pipes), Aluminium (fins)",
-        "heatpipes": 4
-      },
-      "fan": {
-        "model": "Standard",
-        "quantity": 1,
-        "size_mm": 120,
-        "bearing": "Hydro Bearing",
-        "max_rotational_speed_rpm": 2000,
-        "max_airflow_cfm": 75.89,
-        "max_acoustical_noise_db": 31.6,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 220},
-      "warranty": "1 year"
-    }
-  },
-  {
-    "Name": "Corsair A115",
-    "manufacturer": "Corsair",
-    "type": "Air Cooler",
-    "price": 8500,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 164.8, "width": 153, "depth": 155},
-        "weight_g": 1590,
-        "material": "Copper (base and heat-pipes), Aluminium (fins)",
-        "heatpipes": 6
-      },
-      "fan": {
-        "model": "AF140 ELITE",
-        "quantity": 2,
-        "size_mm": 140,
-        "bearing": "Fluid Dynamic Bearing",
-        "max_rotational_speed_rpm": 1600,
-        "max_airflow_cfm": 84.5,
-        "max_acoustical_noise_db": 33.9,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 270},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "DeepCool AK400",
-    "manufacturer": "Deepcool",
-    "type": "Air Cooler",
-    "price": 2499,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 155, "width": 127, "depth": 97},
-        "weight_g": 661,
-        "material": "Copper (heat-pipes), Aluminium (fins)",
-        "heatpipes": 4
-      },
-      "fan": {
-        "model": "FC120P",
-        "quantity": 1,
-        "size_mm": 120,
-        "bearing": "Fluid Dynamic Bearing",
-        "max_rotational_speed_rpm": 1850,
-        "max_airflow_cfm": 66.47,
-        "max_acoustical_noise_db": 29.0,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 220},
-      "warranty": "3 years"
-    }
-  },
-  {
-    "Name": "Cooler Master MasterLiquid 240L Core ARGB",
-    "manufacturer": "Cooler Master",
-    "type": "Liquid Cooler",
-    "price": 6499,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27.2, "width": 277, "depth": 119.6},
-        "weight_g": null,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "120mm ARGB Fan",
-        "quantity": 2,
-        "size_mm": 120,
-        "bearing": "Rifle Bearing",
-        "max_rotational_speed_rpm": 1750,
-        "max_airflow_cfm": 71.93,
-        "max_acoustical_noise_db": 27.2,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": null},
-      "warranty": "3 years"
-    }
-  },
-  {
-    "Name": "Corsair iCUE H100i RGB ELITE",
-    "manufacturer": "Corsair",
-    "type": "Liquid Cooler",
-    "price": 11500,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27, "width": 277, "depth": 120},
-        "weight_g": 910,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "AF120 ELITE",
-        "quantity": 2,
-        "size_mm": 120,
-        "bearing": "Fluid Dynamic Bearing",
-        "max_rotational_speed_rpm": 1850,
-        "max_airflow_cfm": 59.1,
-        "max_acoustical_noise_db": 31.5,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": null},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "Noctua NH-D15S chromax.black",
-    "manufacturer": "Noctua",
-    "type": "Air Cooler",
-    "price": 9499,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 160, "width": 150, "depth": 135},
-        "weight_g": 1150,
-        "material": "Copper (base and heat-pipes), Aluminium (fins)",
-        "heatpipes": 6
-      },
-      "fan": {
-        "model": "NF-A15 HS-PWM chromax.black",
-        "quantity": 1,
-        "size_mm": 140,
-        "bearing": "SSO2",
-        "max_rotational_speed_rpm": 1500,
-        "max_airflow_cfm": 82.5,
-        "max_acoustical_noise_db": 24.6,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 220},
-      "warranty": "6 years"
-    }
-  },
-  {
-    "Name": "DeepCool Assassin IV",
-    "manufacturer": "Deepcool",
-    "type": "Air Cooler",
-    "price": 8200,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA2066", "LGA2011-3", "LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 164, "width": 144, "depth": 147},
-        "weight_g": 1575,
-        "material": "Copper (base and heat-pipes), Aluminium (fins)",
-        "heatpipes": 7
-      },
-      "fan": {
-        "model": "Custom",
-        "quantity": 2,
-        "size_mm": "120 & 140",
-        "bearing": "Fluid Dynamic Bearing",
-        "max_rotational_speed_rpm": 1700,
-        "max_airflow_cfm": 79.1,
-        "max_acoustical_noise_db": 29.3,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 280},
-      "warranty": "6 years"
-    }
-  },
-  {
-    "Name": "Corsair iCUE H170i ELITE LCD XT",
-    "manufacturer": "Corsair",
-    "type": "Liquid Cooler",
-    "price": 28999,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066"],
-        "amd_sockets": ["AM5", "AM4", "sTRX4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27, "width": 457, "depth": 140},
-        "weight_g": 1950,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "AF140 RGB ELITE",
-        "quantity": 3,
-        "size_mm": 140,
-        "bearing": "Fluid Dynamic Bearing",
-        "max_rotational_speed_rpm": 1700,
-        "max_airflow_cfm": 89.0,
-        "max_acoustical_noise_db": 33.8,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": null},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "Cooler Master Hyper 622 Halo",
-    "manufacturer": "Cooler Master",
-    "type": "Air Cooler",
-    "price": 5200,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 157, "width": 125, "depth": 137},
-        "weight_g": 1200,
-        "material": "Copper (heat-pipes), Aluminium (fins)",
-        "heatpipes": 6
-      },
-      "fan": {
-        "model": "Halo² 120",
-        "quantity": 2,
-        "size_mm": 120,
-        "bearing": "Rifle Bearing",
-        "max_rotational_speed_rpm": 2050,
-        "max_airflow_cfm": 51.88,
-        "max_acoustical_noise_db": 27.0,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 250},
-      "warranty": "3 years"
-    }
-  },
-  {
-    "Name": "Noctua NH-P1",
-    "manufacturer": "Noctua",
-    "type": "Air Cooler",
-    "price": 10500,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 158, "width": 154, "depth": 152},
-        "weight_g": 1180,
-        "material": "Copper (base and heat-pipes), Aluminium (fins)",
-        "heatpipes": 6
-      },
-      "fan": {
-        "model": null,
-        "quantity": 0,
-        "size_mm": null,
-        "bearing": null,
-        "max_rotational_speed_rpm": 0,
-        "max_airflow_cfm": 0,
-        "max_acoustical_noise_db": 0,
-        "connector": null
-      },
-      "performance": {"tdp_rating_w": 125},
-      "warranty": "6 years"
-    }
-  },
-  {
-    "Name": "DeepCool LT520",
-    "manufacturer": "Deepcool",
-    "type": "Liquid Cooler",
-    "price": 9500,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA2066", "LGA2011-3", "LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4", "sTRX4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27, "width": 282, "depth": 120},
-        "weight_g": 1504,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "FK120",
-        "quantity": 2,
-        "size_mm": 120,
-        "bearing": "Fluid Dynamic Bearing",
-        "max_rotational_speed_rpm": 2250,
-        "max_airflow_cfm": 85.85,
-        "max_acoustical_noise_db": 32.9,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 280},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "Cooler Master MasterLiquid 280 Mirror ARGB",
-    "manufacturer": "Cooler Master",
-    "type": "Liquid Cooler",
-    "price": 10999,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27.2, "width": 314, "depth": 140},
-        "weight_g": null,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "SickleFlow 140 ARGB",
-        "quantity": 2,
-        "size_mm": 140,
-        "bearing": "Rifle Bearing",
-        "max_rotational_speed_rpm": 1800,
-        "max_airflow_cfm": 62.0,
-        "max_acoustical_noise_db": 27.0,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": null},
-      "warranty": "3 years"
-    }
-  },
-  {
-    "Name": "Cooler Master Hyper 212 EVO V2",
-    "manufacturer": "Cooler Master",
-    "type": "Air Cooler",
-    "price": 3499,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 155, "width": 120, "depth": 80},
-        "weight_g": 760,
-        "material": "Copper (heat-pipes), Aluminium (fins)",
-        "heatpipes": 4
-      },
-      "fan": {
-        "model": "SickleFlow 120 V2",
-        "quantity": 1,
-        "size_mm": 120,
-        "bearing": "Rifle Bearing",
-        "max_rotational_speed_rpm": 1800,
-        "max_airflow_cfm": 62.0,
-        "max_acoustical_noise_db": 27.0,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 180},
-      "warranty": "2 years"
-    }
-  },
-  {
-    "Name": "Noctua NH-U9S chromax.black",
-    "manufacturer": "Noctua",
-    "type": "Air Cooler",
-    "price": 6499,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 125, "width": 95, "depth": 95},
-        "weight_g": 618,
-        "material": "Copper (base and heat-pipes), Aluminium (fins)",
-        "heatpipes": 5
-      },
-      "fan": {
-        "model": "NF-A9 PWM chromax.black",
-        "quantity": 1,
-        "size_mm": 92,
-        "bearing": "SSO2",
-        "max_rotational_speed_rpm": 2000,
-        "max_airflow_cfm": 46.44,
-        "max_acoustical_noise_db": 22.8,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 140},
-      "warranty": "6 years"
-    }
-  },
-  {
-    "Name": "DeepCool LE520",
-    "manufacturer": "Deepcool",
-    "type": "Liquid Cooler",
-    "price": 6200,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27, "width": 282, "depth": 120},
-        "weight_g": 1238,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "ARGB Fan",
-        "quantity": 2,
-        "size_mm": 120,
-        "bearing": "Hydro Bearing",
-        "max_rotational_speed_rpm": 2250,
-        "max_airflow_cfm": 85.85,
-        "max_acoustical_noise_db": 32.9,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 220},
-      "warranty": "3 years"
-    }
-  },
-  {
-    "Name": "Corsair iCUE H115i ELITE CAPELLIX XT",
-    "manufacturer": "Corsair",
-    "type": "Liquid Cooler",
-    "price": 15999,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27, "width": 322, "depth": 137},
-        "weight_g": 1050,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "AF140 RGB ELITE",
-        "quantity": 2,
-        "size_mm": 140,
-        "bearing": "Fluid Dynamic Bearing",
-        "max_rotational_speed_rpm": 1700,
-        "max_airflow_cfm": 89.0,
-        "max_acoustical_noise_db": 33.8,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": null},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "Noctua NH-L12S",
-    "manufacturer": "Noctua",
-    "type": "Air Cooler",
-    "price": 5799,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 70, "width": 128, "depth": 146},
-        "weight_g": 520,
-        "material": "Copper (base and heat-pipes), Aluminium (fins)",
-        "heatpipes": 4
-      },
-      "fan": {
-        "model": "NF-A12x15 PWM",
-        "quantity": 1,
-        "size_mm": 120,
-        "bearing": "SSO2",
-        "max_rotational_speed_rpm": 1850,
-        "max_airflow_cfm": 55.44,
-        "max_acoustical_noise_db": 23.9,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 140},
-      "warranty": "6 years"
-    }
-  },
-  {
-    "Name": "Cooler Master MasterAir MA624 Stealth",
-    "manufacturer": "Cooler Master",
-    "type": "Air Cooler",
-    "price": 9500,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 160, "width": 144.9, "depth": 153.2},
-        "weight_g": 1620,
-        "material": "Copper (base and heat-pipes), Aluminium (fins)",
-        "heatpipes": 6
-      },
-      "fan": {
-        "model": "SickleFlow 140 & SickleFlow 120",
-        "quantity": 2,
-        "size_mm": "140 & 120",
-        "bearing": "Rifle Bearing",
-        "max_rotational_speed_rpm": 1400,
-        "max_airflow_cfm": 67.0,
-        "max_acoustical_noise_db": 27.0,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 250},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "DeepCool LT720",
-    "manufacturer": "Deepcool",
-    "type": "Liquid Cooler",
-    "price": 11800,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA2066", "LGA2011-3", "LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4", "sTRX4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27, "width": 402, "depth": 120},
-        "weight_g": 1856,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "FK120",
-        "quantity": 3,
-        "size_mm": 120,
-        "bearing": "Fluid Dynamic Bearing",
-        "max_rotational_speed_rpm": 2250,
-        "max_airflow_cfm": 85.85,
-        "max_acoustical_noise_db": 32.9,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 300},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "Corsair A500 Dual Fan",
-    "manufacturer": "Corsair",
-    "type": "Air Cooler",
-    "price": 7499,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1200", "LGA115x", "LGA2066", "LGA2011"],
-        "amd_sockets": ["AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 169, "width": 144, "depth": 171},
-        "weight_g": 1460,
-        "material": "Copper (base and heat-pipes), Aluminium (fins)",
-        "heatpipes": 4
-      },
-      "fan": {
-        "model": "ML120",
-        "quantity": 2,
-        "size_mm": 120,
-        "bearing": "Magnetic Levitation",
-        "max_rotational_speed_rpm": 2400,
-        "max_airflow_cfm": 75.0,
-        "max_acoustical_noise_db": 36.0,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 250},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "Noctua NH-C14S",
-    "manufacturer": "Noctua",
-    "type": "Air Cooler",
-    "price": 7599,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 115, "width": 140, "depth": 163},
-        "weight_g": 1015,
-        "material": "Copper (base and heat-pipes), Aluminium (fins)",
-        "heatpipes": 6
-      },
-      "fan": {
-        "model": "NF-A14 PWM",
-        "quantity": 1,
-        "size_mm": 140,
-        "bearing": "SSO2",
-        "max_rotational_speed_rpm": 1500,
-        "max_airflow_cfm": 82.5,
-        "max_acoustical_noise_db": 24.6,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 180},
-      "warranty": "6 years"
-    }
-  },
-  {
-    "Name": "Cooler Master PL360 Flux",
-    "manufacturer": "Cooler Master",
-    "type": "Liquid Cooler",
-    "price": 16500,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA2066", "LGA2011-3"],
-        "amd_sockets": ["AM5", "AM4", "TR4"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 27.2, "width": 394, "depth": 119.6},
-        "weight_g": null,
-        "material": "Aluminium (radiator), Copper (cold plate)",
-        "heatpipes": null
-      },
-      "fan": {
-        "model": "PL-Flux Fan",
-        "quantity": 3,
-        "size_mm": 120,
-        "bearing": "Loop Dynamic Bearing",
-        "max_rotational_speed_rpm": 2300,
-        "max_airflow_cfm": 72.3,
-        "max_acoustical_noise_db": 32.0,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": null},
-      "warranty": "5 years"
-    }
-  },
-  {
-    "Name": "Ant Esports ICE-C612",
-    "manufacturer": "Ant Esports",
-    "type": "Air Cooler",
-    "price": 1599,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4", "AM3+"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 157, "width": 124, "depth": 102},
-        "weight_g": 850,
-        "material": "Copper (heat-pipes), Aluminium (fins)",
-        "heatpipes": 6
-      },
-      "fan": {
-        "model": "120mm ARGB Fan",
-        "quantity": 1,
-        "size_mm": 120,
-        "bearing": "Hydro Bearing",
-        "max_rotational_speed_rpm": 1600,
-        "max_airflow_cfm": 68.2,
-        "max_acoustical_noise_db": 32.0,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 180},
-      "warranty": "3 years"
-    }
-  },
-  {
-    "Name": "Antec A400i",
-    "manufacturer": "Antec",
-    "type": "Air Cooler",
-    "price": 1690,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x", "LGA775", "LGA1366"],
-        "amd_sockets": ["AM5", "AM4", "AM3+", "AM2+"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 155, "width": 125, "depth": 76},
-        "weight_g": 748,
-        "material": "Copper (heat-pipes), Aluminium (fins)",
-        "heatpipes": 4
-      },
-      "fan": {
-        "model": "120mm RGB Fan",
-        "quantity": 1,
-        "size_mm": 120,
-        "bearing": "Hydraulic Bearing",
-        "max_rotational_speed_rpm": 1800,
-        "max_airflow_cfm": 77.0,
-        "max_acoustical_noise_db": 34.5,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 150},
-      "warranty": "3 years"
-    }
-  },
-  {
-    "Name": "DeepCool Gammaxx 200T",
-    "manufacturer": "Deepcool",
-    "type": "Air Cooler",
-    "price": 1599,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1200", "LGA115x", "LGA775"],
-        "amd_sockets": ["AM4", "AM3+", "AM2+", "FM2+", "FM1"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 131.5, "width": 128, "depth": 70.5},
-        "weight_g": 361,
-        "material": "Copper (heat-pipes), Aluminium (fins)",
-        "heatpipes": 2
-      },
-      "fan": {
-        "model": "120mm Blue LED Fan",
-        "quantity": 1,
-        "size_mm": 120,
-        "bearing": "Hydro Bearing",
-        "max_rotational_speed_rpm": 1600,
-        "max_airflow_cfm": 54.25,
-        "max_acoustical_noise_db": 26.1,
-        "connector": "4-pin PWM"
-      },
-      "performance": {"tdp_rating_w": 100},
-      "warranty": "1 year"
-    }
-  },
-  {
-    "Name": "Ant Esports ICE-C200 V2",
-    "manufacturer": "Ant Esports",
-    "type": "Air Cooler",
-    "price": 850,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1700", "LGA1200", "LGA115x"],
-        "amd_sockets": ["AM5", "AM4", "AM3+", "AM2+"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 128, "width": 108, "depth": 65},
-        "weight_g": 320,
-        "material": "Copper (heat-pipes), Aluminium (fins)",
-        "heatpipes": 2
-      },
-      "fan": {
-        "model": "120mm Rainbow LED Fan",
-        "quantity": 1,
-        "size_mm": 120,
-        "bearing": "Hydraulic Bearing",
-        "max_rotational_speed_rpm": 1800,
-        "max_airflow_cfm": 42.5,
-        "max_acoustical_noise_db": 28.0,
-        "connector": "3-pin"
-      },
-      "performance": {"tdp_rating_w": 95},
-      "warranty": "2 years"
-    }
-  },
-  {
-    "Name": "Antec A30 Pro",
-    "manufacturer": "Antec",
-    "type": "Air Cooler",
-    "price": 865,
-    "currency": "INR",
-    "specifications": {
-      "compatibility": {
-        "intel_sockets": ["LGA1200", "LGA115x", "LGA775"],
-        "amd_sockets": ["AM4", "AM3+", "AM2+"]
-      },
-      "heatsink": {
-        "dimensions_mm": {"height": 130, "width": 92, "depth": 50},
-        "weight_g": 280,
-        "material": "Aluminium (fins)",
-        "heatpipes": 2
-      },
-      "fan": {
-        "model": "92mm Blue LED Fan",
-        "quantity": 1,
-        "size_mm": 92,
-        "bearing": "Sleeve Bearing",
-        "max_rotational_speed_rpm": 2000,
-        "max_airflow_cfm": 36.0,
-        "max_acoustical_noise_db": 20.0,
-        "connector": "3-pin"
-      },
-      "performance": {"tdp_rating_w": 95},
-      "warranty": "1 year"
-    }
-  }
 ]

@@ -1,2891 +1,2939 @@
 [
-  {
-    "name": "NZXT H5 Flow",
-    "manufacturer": "NZXT",
-    "price": 6999,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 466,
-        "width": 227,
-        "depth": 446
-      },
-      "material": "SGCC Steel, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 365,
-        "max_cpu_cooler_height": 165,
-        "max_psu_length": 185
-      },
-      "storage_bays": {
-        "3.5_inch": 1,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "2 x 120 or 2 x 140",
-        "top_mm": "2 x 120",
-        "rear_mm": "1 x 120",
-        "bottom_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "280",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "F120Q"
-        },
-        {
-          "location": "Bottom",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "F120Q (Angled)"
-        }
-      ],
-      "weight_kg": 7.01
-    }
-  },
-  {
-    "name": "Corsair 4000D Airflow",
-    "manufacturer": "Corsair",
-    "price": 6799,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 466,
-        "width": 230,
-        "depth": 453
-      },
-      "material": "Steel, Tempered Glass, Plastic",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 360,
-        "max_cpu_cooler_height": 170,
-        "max_psu_length": 220
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360 or 280",
-        "top_mm": "280 or 240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "AirGuide"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "AirGuide"
-        }
-      ],
-      "weight_kg": 7.8
-    }
-  },
-  {
-    "name": "DeepCool CH370",
-    "manufacturer": "Deepcool",
-    "price": 4500,
-    "currency": "INR",
-    "type": "Micro-ATX Mini-Tower",
-    "form_factor": "Micro-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 428,
-        "width": 215,
-        "depth": 431
-      },
-      "material": "ABS, SPCC, Tempered Glass",
-      "motherboard_support": [
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 320,
-        "max_cpu_cooler_height": 165,
-        "max_psu_length": 160
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 3
-      },
-      "expansion_slots": 4,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360 or 280 or 240",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 0,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "PWM"
-        }
-      ],
-      "weight_kg": 5.3
-    }
-  },
-  {
-    "name": "Cooler Master MasterBox Q300L",
-    "manufacturer": "Cooler Master",
-    "price": 3800,
-    "currency": "INR",
-    "type": "Micro-ATX Mini-Tower",
-    "form_factor": "Micro-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 378,
-        "width": 230,
-        "depth": 387
-      },
-      "material": "Steel, Plastic, Acrylic",
-      "motherboard_support": [
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 360,
-        "max_cpu_cooler_height": 159,
-        "max_psu_length": 160
-      },
-      "storage_bays": {
-        "3.5_inch": 1,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 4,
-      "fan_support": {
-        "front_mm": "2 x 120 or 2 x 140",
-        "top_mm": "2 x 120",
-        "rear_mm": "1 x 120",
-        "bottom_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 0,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "Non-LED"
-        }
-      ],
-      "weight_kg": 3.7
-    }
-  },
-  {
-    "name": "Ant Esports ICE-100 Air Mini",
-    "manufacturer": "Ant Esports",
-    "price": 3500,
-    "currency": "INR",
-    "type": "Micro-ATX Mini-Tower",
-    "form_factor": "Micro-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 385,
-        "width": 275,
-        "depth": 350
-      },
-      "material": "Steel, Tempered Glass, Mesh",
-      "motherboard_support": [
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 340,
-        "max_cpu_cooler_height": 160,
-        "max_psu_length": 180
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 4,
-      "fan_support": {
-        "front_mm": "2 x 120",
-        "top_mm": "2 x 120",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "240",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 0,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 2,
-          "size_mm": 120,
-          "type": "ARGB"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "ARGB"
-        }
-      ],
-      "weight_kg": 4.5
-    }
-  },
-  {
-    "name": "Antec AX20",
-    "manufacturer": "Antec",
-    "price": 3200,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 451,
-        "width": 207,
-        "depth": 398
-      },
-      "material": "Steel, Plastic",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 270,
-        "max_cpu_cooler_height": 155,
-        "max_psu_length": 170
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120",
-        "top_mm": "2 x 120",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "240"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_2_0_type_a": 2,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "Fixed-Mode RGB"
-        }
-      ],
-      "weight_kg": 3.5
-    }
-  },
-  {
-    "name": "Lian Li Lancool II Mesh C",
-    "manufacturer": "Lian Li",
-    "price": 8500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 494,
-        "width": 229,
-        "depth": 478
-      },
-      "material": "Steel, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 384,
-        "max_cpu_cooler_height": 176,
-        "max_psu_length": 210
-      },
-      "storage_bays": {
-        "3.5_inch": 3,
-        "2.5_inch": 6
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360 or 280",
-        "top_mm": "240"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 2,
-          "size_mm": 140,
-          "type": "ARGB"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "ARGB"
-        }
-      ],
-      "weight_kg": 11.3
-    }
-  },
-  {
-    "name": "Hyte Y60",
-    "manufacturer": "Hyte",
-    "price": 14500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 471,
-        "width": 285,
-        "depth": 459
-      },
-      "material": "Steel, Tempered Glass, ABS",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 375,
-        "max_cpu_cooler_height": 160,
-        "max_psu_length": 235
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 4
-      },
-      "expansion_slots": 6,
-      "fan_support": {
-        "front_mm": "2 x 120 or 2 x 140",
-        "top_mm": "3 x 120",
-        "rear_mm": "1 x 120",
-        "bottom_mm": "2 x 120 or 2 x 140"
-      },
-      "radiator_support": {
-        "front_mm": "280",
-        "top_mm": "360",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [
-        {
-          "location": "Bottom",
-          "quantity": 2,
-          "size_mm": 120,
-          "type": "FE12"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "FE12"
-        }
-      ],
-      "weight_kg": 9.6
-    }
-  },
-  {
-    "name": "Corsair 3000D Airflow",
-    "manufacturer": "Corsair",
-    "price": 5500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 466,
-        "width": 230,
-        "depth": 462
-      },
-      "material": "Steel, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 360,
-        "max_cpu_cooler_height": 170,
-        "max_psu_length": 220
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360 or 280",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 0,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 2,
-          "size_mm": 120,
-          "type": "AirGuide"
-        }
-      ],
-      "weight_kg": 7.2
-    }
-  },
-  {
-    "name": "NZXT H6 Flow",
-    "manufacturer": "NZXT",
-    "price": 8500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 435,
-        "width": 287,
-        "depth": 415
-      },
-      "material": "SGCC Steel, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 365,
-        "max_cpu_cooler_height": 163,
-        "max_psu_length": 200
-      },
-      "storage_bays": {
-        "3.5_inch": 1,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120",
-        "top_mm": "2 x 140",
-        "rear_mm": "1 x 120",
-        "bottom_mm": "2 x 140"
-      },
-      "radiator_support": {
-        "top_mm": "360",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "F120Q (Angled)"
-        }
-      ],
-      "weight_kg": 9.4
-    }
-  },
-  {
-    "name": "DeepCool CC560",
-    "manufacturer": "Deepcool",
-    "price": 4200,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 477,
-        "width": 210,
-        "depth": 416
-      },
-      "material": "ABS, SPCC, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 370,
-        "max_cpu_cooler_height": 163,
-        "max_psu_length": 170
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 3
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_2_0_type_a": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "Fixed LED"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "Fixed LED"
-        }
-      ],
-      "weight_kg": 5.25
-    }
-  },
-  {
-    "name": "Cooler Master TD500 Mesh V2",
-    "manufacturer": "Cooler Master",
-    "price": 8200,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 500,
-        "width": 210,
-        "depth": 499
-      },
-      "material": "Steel, Mesh, Plastic, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 410,
-        "max_cpu_cooler_height": 165,
-        "max_psu_length": 200
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 3
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "3 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360 or 280",
-        "top_mm": "360 or 280",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "CF120 ARGB"
-        }
-      ],
-      "weight_kg": 6.95
-    }
-  },
-  {
-    "name": "Lian Li O11 Dynamic EVO",
-    "manufacturer": "Lian Li",
-    "price": 14500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 465,
-        "width": 285,
-        "depth": 459
-      },
-      "material": "Aluminium, Steel, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 426,
-        "max_cpu_cooler_height": 167,
-        "max_psu_length": 220
-      },
-      "storage_bays": {
-        "3.5_inch": 4,
-        "2.5_inch": 6
-      },
-      "expansion_slots": 8,
-      "fan_support": {
-        "front_mm": "N/A",
-        "top_mm": "3 x 120 or 2 x 140",
-        "rear_mm": "1 x 120",
-        "bottom_mm": "3 x 120 or 2 x 140",
-        "side_mm": "3 x 120 or 2 x 140"
-      },
-      "radiator_support": {
-        "top_mm": "360 or 280",
-        "bottom_mm": "360 or 280",
-        "side_mm": "360 or 280"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [],
-      "weight_kg": 12.7
-    }
-  },
-  {
-    "name": "NZXT H7 Flow",
-    "manufacturer": "NZXT",
-    "price": 9500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 505,
-        "width": 230,
-        "depth": 480
-      },
-      "material": "SGCC Steel, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 400,
-        "max_cpu_cooler_height": 185,
-        "max_psu_length": 200
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 6
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "3 x 120 or 2 x 140",
-        "rear_mm": "1 x 120 or 1 x 140"
-      },
-      "radiator_support": {
-        "front_mm": "360 or 280",
-        "top_mm": "360 or 280",
-        "rear_mm": "140"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "F120Q"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "F120Q"
-        }
-      ],
-      "weight_kg": 10.26
-    }
-  },
-  {
-    "name": "Corsair 5000D Airflow",
-    "manufacturer": "Corsair",
-    "price": 13500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 520,
-        "width": 245,
-        "depth": 520
-      },
-      "material": "Steel, Tempered Glass, Plastic",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 420,
-        "max_cpu_cooler_height": 170,
-        "max_psu_length": 225
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 4
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "3 x 120 or 2 x 140",
-        "rear_mm": "1 x 120",
-        "side_mm": "3 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360 or 280",
-        "top_mm": "360 or 280",
-        "rear_mm": "120",
-        "side_mm": "360"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "AirGuide"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "AirGuide"
-        }
-      ],
-      "weight_kg": 12.3
-    }
-  },
-  {
-    "name": "Hyte Y40",
-    "manufacturer": "Hyte",
-    "price": 11500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 472,
-        "width": 240,
-        "depth": 439
-      },
-      "material": "Steel, Tempered Glass, ABS",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 422,
-        "max_cpu_cooler_height": 183,
-        "max_psu_length": 224
-      },
-      "storage_bays": {
-        "3.5_inch": 1,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 4,
-      "fan_support": {
-        "front_mm": "2 x 120 or 2 x 140",
-        "top_mm": "3 x 120",
-        "rear_mm": "1 x 120",
-        "bottom_mm": "1 x 120 or 1 x 140"
-      },
-      "radiator_support": {
-        "front_mm": "280",
-        "top_mm": "360",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [
-        {
-          "location": "Bottom",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "PWM"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "PWM"
-        }
-      ],
-      "weight_kg": 8.5
-    }
-  },
-  {
-    "name": "DeepCool Matrexx 55 Mesh ADD-RGB 4F",
-    "manufacturer": "Deepcool",
-    "price": 5200,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 479,
-        "width": 210,
-        "depth": 446
-      },
-      "material": "ABS, SPCC, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 370,
-        "max_cpu_cooler_height": 160,
-        "max_psu_length": 170
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 4
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_2_0_type_a": 2,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "ARGB"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "ARGB"
-        }
-      ],
-      "weight_kg": 7.4
-    }
-  },
-  {
-    "name": "Lian Li Lancool III",
-    "manufacturer": "Lian Li",
-    "price": 13800,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 523,
-        "width": 238,
-        "depth": 526
-      },
-      "material": "Aluminium, Steel, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 435,
-        "max_cpu_cooler_height": 187,
-        "max_psu_length": 220
-      },
-      "storage_bays": {
-        "3.5_inch": 4,
-        "2.5_inch": 8
-      },
-      "expansion_slots": 8,
-      "fan_support": {
-        "front_mm": "3 x 120 or 3 x 140",
-        "top_mm": "3 x 120 or 3 x 140",
-        "rear_mm": "1 x 120 or 1 x 140",
-        "bottom_mm": "3 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360 or 420",
-        "top_mm": "360 or 420",
-        "bottom_mm": "360"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 140,
-          "type": "PWM"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 140,
-          "type": "PWM"
-        }
-      ],
-      "weight_kg": 14.1
-    }
-  },
-  {
-    "name": "Antec Performance 1 FT",
-    "manufacturer": "Antec",
-    "price": 12500,
-    "currency": "INR",
-    "type": "Full-Tower",
-    "form_factor": "E-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 522,
-        "width": 230,
-        "depth": 522
-      },
-      "material": "Steel, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 400,
-        "max_cpu_cooler_height": 175,
-        "max_psu_length": 245
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 3
-      },
-      "expansion_slots": 8,
-      "fan_support": {
-        "front_mm": "3 x 120 or 3 x 140",
-        "top_mm": "3 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "420",
-        "top_mm": "360",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 140,
-          "type": "Storm T3 PWM"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "Storm T3 PWM"
-        }
-      ],
-      "weight_kg": 12.55
-    }
-  },
-  {
-    "name": "Cooler Master HAF 500",
-    "manufacturer": "Cooler Master",
-    "price": 9800,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 510,
-        "width": 224,
-        "depth": 516
-      },
-      "material": "Steel, Mesh, Plastic, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 410,
-        "max_cpu_cooler_height": 167,
-        "max_psu_length": 180
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140 or 2 x 200",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360 or 280",
-        "top_mm": "280 or 240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 2,
-          "size_mm": 200,
-          "type": "ARGB"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "SickleFlow PWM ARGB"
-        }
-      ],
-      "weight_kg": 9.5
-    }
-  },
-  {
-    "name": "Corsair iCUE 220T RGB Airflow",
-    "manufacturer": "Corsair",
-    "price": 7500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 450,
-        "width": 210,
-        "depth": 395
-      },
-      "material": "Steel, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 300,
-        "max_cpu_cooler_height": 160,
-        "max_psu_length": 180
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360 or 280",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 0,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "SP120 RGB PRO"
-        }
-      ],
-      "weight_kg": 6.5
-    }
-  },
-  {
-    "name": "Ant Esports Crystal 4K",
-    "manufacturer": "Ant Esports",
-    "price": 6500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 480,
-        "width": 210,
-        "depth": 440
-      },
-      "material": "Steel, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 360,
-        "max_cpu_cooler_height": 165,
-        "max_psu_length": 180
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 3
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_2_0_type_a": 2,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "ARGB"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "ARGB"
-        }
-      ],
-      "weight_kg": 7.2
-    }
-  },
-  {
-    "name": "NZXT H9 Flow",
-    "manufacturer": "NZXT",
-    "price": 13500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 495,
-        "width": 290,
-        "depth": 466
-      },
-      "material": "SGCC Steel, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 435,
-        "max_cpu_cooler_height": 165,
-        "max_psu_length": 200
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 6
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "N/A",
-        "top_mm": "3 x 120 or 2 x 140",
-        "rear_mm": "1 x 120",
-        "bottom_mm": "3 x 120 or 2 x 140",
-        "side_mm": "3 x 120"
-      },
-      "radiator_support": {
-        "top_mm": "360",
-        "rear_mm": "120",
-        "bottom_mm": "360",
-        "side_mm": "360"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [
-        {
-          "location": "Side",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "F120Q"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "F120Q"
-        }
-      ],
-      "weight_kg": 12.1
-    }
-  },
-  {
-    "name": "DeepCool CH560 Digital",
-    "manufacturer": "Deepcool",
-    "price": 7800,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 471,
-        "width": 230,
-        "depth": 458
-      },
-      "material": "ABS, SPCC, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 380,
-        "max_cpu_cooler_height": 175,
-        "max_psu_length": 170
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 3
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120 or 1 x 140"
-      },
-      "radiator_support": {
-        "front_mm": "360",
-        "top_mm": "360",
-        "rear_mm": "140"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 140,
-          "type": "ARGB"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "ARGB"
-        }
-      ],
-      "weight_kg": 7.5
-    }
-  },
-  {
-    "name": "Antec NX292",
-    "manufacturer": "Antec",
-    "price": 3650,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 462,
-        "width": 215,
-        "depth": 406
-      },
-      "material": "Steel, Plastic, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 320,
-        "max_cpu_cooler_height": 160,
-        "max_psu_length": 165
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_2_0_type_a": 2,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "Fixed-Mode RGB"
-        }
-      ],
-      "weight_kg": 4.5
-    }
-  },
-  {
-    "name": "Cooler Master MasterBox K501L ARGB",
-    "manufacturer": "Cooler Master",
-    "price": 3999,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 499,
-        "width": 217,
-        "depth": 469
-      },
-      "material": "Steel, Mesh, Plastic, Acrylic",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 410,
-        "max_cpu_cooler_height": 165,
-        "max_psu_length": 180
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "3 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_2_0_type_a": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 2,
-          "size_mm": 120,
-          "type": "ARGB"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "Non-LED"
-        }
-      ],
-      "weight_kg": 6.2
-    }
-  },
-  {
-    "name": "Ant Esports 200 Air Mini",
-    "manufacturer": "Ant Esports",
-    "price": 2850,
-    "currency": "INR",
-    "type": "Micro-ATX Mini-Tower",
-    "form_factor": "Micro-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 390,
-        "width": 200,
-        "depth": 340
-      },
-      "material": "Steel, Mesh",
-      "motherboard_support": [
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 260,
-        "max_cpu_cooler_height": 160,
-        "max_psu_length": 160
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 1
-      },
-      "expansion_slots": 4,
-      "fan_support": {
-        "front_mm": "2 x 120",
-        "top_mm": "2 x 120",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_2_0_type_a": 2,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 2,
-          "size_mm": 120,
-          "type": "Fixed RGB"
-        }
-      ],
-      "weight_kg": 3.4
-    }
-  },
-  {
-    "name": "DeepCool Matrexx 40 3FS",
-    "manufacturer": "Deepcool",
-    "price": 3950,
-    "currency": "INR",
-    "type": "Micro-ATX Mini-Tower",
-    "form_factor": "Micro-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 431,
-        "width": 215,
-        "depth": 400
-      },
-      "material": "ABS, SPCC, Tempered Glass",
-      "motherboard_support": [
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 320,
-        "max_cpu_cooler_height": 165,
-        "max_psu_length": 160
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 4,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "280",
-        "top_mm": "280",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_2_0_type_a": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 2,
-          "size_mm": 120,
-          "type": "Tri-Color LED"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "Tri-Color LED"
-        }
-      ],
-      "weight_kg": 5.2
-    }
-  },
-  {
-    "name": "Antec AX61 Elite",
-    "manufacturer": "Antec",
-    "price": 3999,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 486,
-        "width": 210,
-        "depth": 405
-      },
-      "material": "Steel, Plastic, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 320,
-        "max_cpu_cooler_height": 160,
-        "max_psu_length": 165
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360",
-        "top_mm": "240"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_2_0_type_a": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "ARGB"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "ARGB"
-        }
-      ],
-      "weight_kg": 5.0
-    }
-  },
-  {
-    "name": "Cooler Master CMP 510",
-    "manufacturer": "Cooler Master",
-    "price": 3950,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 463,
-        "width": 204,
-        "depth": 445
-      },
-      "material": "Steel, Plastic, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 350,
-        "max_cpu_cooler_height": 161,
-        "max_psu_length": 160
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "280",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_2_0_type_a": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "ARGB"
-        }
-      ],
-      "weight_kg": 5.1
-    }
-  },
-  {
-    "name": "Ant Esports 510 Air",
-    "manufacturer": "Ant Esports",
-    "price": 3999,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 470,
-        "width": 210,
-        "depth": 415
-      },
-      "material": "Steel, Mesh, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 340,
-        "max_cpu_cooler_height": 160,
-        "max_psu_length": 180
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "360",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_2_0_type_a": 2,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "ARGB"
-        },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "ARGB"
-        }
-      ],
-      "weight_kg": 5.8
-    }
-  },
-  {
-    "name": "DeepCool Macube 110",
-    "manufacturer": "Deepcool",
-    "price": 3850,
-    "currency": "INR",
-    "type": "Micro-ATX Mini-Tower",
-    "form_factor": "Micro-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 431,
-        "width": 225,
-        "depth": 400
-      },
-      "material": "ABS, SPCC, Tempered Glass",
-      "motherboard_support": [
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 330,
-        "max_cpu_cooler_height": 165,
-        "max_psu_length": 160
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 4,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "280",
-        "top_mm": "280",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 0,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "DC Fan"
-        }
-      ],
-      "weight_kg": 6.2
-    }
-  },
     {
-    "name": "Lian Li Lancool 205M Mesh",
-    "manufacturer": "Lian Li",
-    "price": 3999,
-    "currency": "INR",
-    "type": "Micro-ATX Mini-Tower",
-    "form_factor": "Micro-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 400,
-        "width": 210,
-        "depth": 415
-      },
-      "material": "Steel, Tempered Glass",
-      "motherboard_support": [
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 375,
-        "max_cpu_cooler_height": 160,
-        "max_psu_length": 180
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 4,
-      "fan_support": {
-        "front_mm": "2 x 120 or 2 x 140",
-        "top_mm": "2 x 120",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "240",
-        "top_mm": "240"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 0,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 2,
-          "size_mm": 140,
-          "type": "ARGB"
-        }
-      ],
-      "weight_kg": 6.0
-    }
-  },
-  {
-    "name": "Cooler Master MasterBox MB311L ARGB",
-    "manufacturer": "Cooler Master",
-    "price": 3950,
-    "currency": "INR",
-    "type": "Micro-ATX Mini-Tower",
-    "form_factor": "Micro-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 435.5,
-        "width": 217.5,
-        "depth": 410
-      },
-      "material": "Steel, Mesh, Plastic, Tempered Glass",
-      "motherboard_support": [
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 344,
-        "max_cpu_cooler_height": 166,
-        "max_psu_length": 140
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 4,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "280",
-        "top_mm": "240",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 0,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 2,
-          "size_mm": 120,
-          "type": "ARGB"
-        }
-      ],
-      "weight_kg": 5.47
-    }
-  },
-  {
-    "name": "Antec DP301M",
-    "manufacturer": "Antec",
-    "price": 3750,
-    "currency": "INR",
-    "type": "Micro-ATX Mini-Tower",
-    "form_factor": "Micro-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 420,
-        "width": 210,
-        "depth": 402
-      },
-      "material": "Steel, Plastic, Tempered Glass",
-      "motherboard_support": [
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 360,
-        "max_cpu_cooler_height": 160,
-        "max_psu_length": 170
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 4,
-      "fan_support": {
-        "front_mm": "3 x 120 or 2 x 140",
-        "top_mm": "2 x 120 or 2 x 140",
-        "rear_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "280",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 0,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "Non-LED"
-        }
-      ],
-      "weight_kg": 4.9
-    }
-  },
-  {
-    "name": "Ant Esports Si26",
-    "manufacturer": "Ant Esports",
-    "price": 2200,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 428,
-        "width": 190,
-        "depth": 335
-      },
-      "material": "Steel, Plastic",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 265,
-        "max_cpu_cooler_height": 160,
-        "max_psu_length": 180
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "2 x 120",
-        "rear_mm": "1 x 120",
-        "side_mm": "1 x 120"
-      },
-      "radiator_support": {
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 1,
-        "usb_2_0_type_a": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "Non-LED"
-        }
-      ],
-      "weight_kg": 2.8
-    }
-  },
-  {
-    "name": "Lian Li O11 Vision",
-    "manufacturer": "Lian Li",
-    "price": 15500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 480,
-        "width": 304,
-        "depth": 464.5
-      },
-      "material": "Steel, Aluminium, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 455,
-        "max_cpu_cooler_height": 167,
-        "max_psu_length": 220
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 3
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "N/A",
-        "top_mm": "N/A",
-        "rear_mm": "2 x 120",
-        "bottom_mm": "3 x 120 or 2 x 140",
-        "side_mm": "3 x 120 or 2 x 140"
-      },
-      "radiator_support": {
-        "rear_mm": "240",
-        "bottom_mm": "360 or 280"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [],
-      "weight_kg": 11.6
-    }
-  },
-  {
-    "name": "Hyte Y70 Touch",
-    "manufacturer": "Hyte",
-    "price": 34999,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 470,
-        "width": 320,
-        "depth": 470
-      },
-      "material": "Steel, Tempered Glass, ABS",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 422,
-        "max_cpu_cooler_height": 180,
-        "max_psu_length": 235
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 4
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "N/A",
-        "top_mm": "3 x 120 or 2 x 140",
-        "rear_mm": "1 x 120 or 1 x 140",
-        "bottom_mm": "3 x 120 or 2 x 140",
-        "side_mm": "3 x 120 or 2 x 140"
-      },
-      "radiator_support": {
-        "top_mm": "360 or 280",
-        "rear_mm": "140",
-        "side_mm": "360 or 280"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [],
-      "weight_kg": 11.0
-    }
-  },
-  {
-    "name": "NZXT H9 Elite",
-    "manufacturer": "NZXT",
-    "price": 19999,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 495,
-        "width": 290,
-        "depth": 466
-      },
-      "material": "SGCC Steel, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 435,
-        "max_cpu_cooler_height": 165,
-        "max_psu_length": 200
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 6
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "N/A",
-        "top_mm": "3 x 120 or 2 x 140",
-        "rear_mm": "1 x 120",
-        "bottom_mm": "3 x 120 or 2 x 140",
-        "side_mm": "3 x 120"
-      },
-      "radiator_support": {
-        "top_mm": "360",
-        "rear_mm": "120",
-        "bottom_mm": "360",
-        "side_mm": "360"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [
-        {
-          "location": "Side",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "F120 RGB Duo"
+        "name": "NZXT H5 Flow",
+        "manufacturer": "NZXT",
+        "price": 6999,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 466,
+                "width": 227,
+                "depth": 446
+            },
+            "material": "SGCC Steel, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 365,
+                "max_cpu_cooler_height": 165,
+                "max_psu_length": 185
+            },
+            "storage_bays": {
+                "3.5_inch": 1,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "2 x 120 or 2 x 140",
+                "top_mm": "2 x 120",
+                "rear_mm": "1 x 120",
+                "bottom_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "280",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "F120Q"
+                },
+                {
+                    "location": "Bottom",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "F120Q (Angled)"
+                }
+            ],
+            "weight_kg": 7.01
         },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "F120Q"
-        }
-      ],
-      "weight_kg": 13.1
-    }
-  },
-  {
-    "name": "Corsair 7000D Airflow",
-    "manufacturer": "Corsair",
-    "price": 22500,
-    "currency": "INR",
-    "type": "Full-Tower",
-    "form_factor": "E-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 600,
-        "width": 248,
-        "depth": 550
-      },
-      "material": "Steel, Plastic, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 450,
-        "max_cpu_cooler_height": 190,
-        "max_psu_length": 225
-      },
-      "storage_bays": {
-        "3.5_inch": 6,
-        "2.5_inch": 4
-      },
-      "expansion_slots": 8,
-      "fan_support": {
-        "front_mm": "4 x 120 or 3 x 140",
-        "top_mm": "3 x 120 or 3 x 140",
-        "rear_mm": "1 x 120 or 1 x 140",
-        "side_mm": "4 x 120"
-      },
-      "radiator_support": {
-        "front_mm": "480 or 420",
-        "top_mm": "420 or 360",
-        "rear_mm": "140",
-        "side_mm": "480"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 4,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 2,
-          "size_mm": 140,
-          "type": "AirGuide"
+        "link": ""
+    },
+    {
+        "name": "Corsair 4000D Airflow",
+        "manufacturer": "Corsair",
+        "price": 6799,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 466,
+                "width": 230,
+                "depth": 453
+            },
+            "material": "Steel, Tempered Glass, Plastic",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 360,
+                "max_cpu_cooler_height": 170,
+                "max_psu_length": 220
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360 or 280",
+                "top_mm": "280 or 240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "AirGuide"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "AirGuide"
+                }
+            ],
+            "weight_kg": 7.8
         },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 140,
-          "type": "AirGuide"
-        }
-      ],
-      "weight_kg": 18.7
-    }
-  },
-  {
-    "name": "Cooler Master HAF 700 EVO",
-    "manufacturer": "Cooler Master",
-    "price": 38000,
-    "currency": "INR",
-    "type": "Full-Tower",
-    "form_factor": "E-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 626,
-        "width": 291,
-        "depth": 666
-      },
-      "material": "Steel, Plastic, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 490,
-        "max_cpu_cooler_height": 166,
-        "max_psu_length": 200
-      },
-      "storage_bays": {
-        "3.5_inch": 12,
-        "2.5_inch": 12
-      },
-      "expansion_slots": 8,
-      "fan_support": {
-        "front_mm": "2 x 200",
-        "top_mm": "2 x 200 or 3 x 140 or 6 x 120",
-        "rear_mm": "2 x 120",
-        "bottom_mm": "3 x 120 or 3 x 140",
-        "side_mm": "4 x 120 or 3 x 140"
-      },
-      "radiator_support": {
-        "front_mm": "N/A",
-        "top_mm": "420 or 360",
-        "rear_mm": "240",
-        "bottom_mm": "420",
-        "side_mm": "480"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 4,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 2,
-          "size_mm": 200,
-          "type": "SickleFlow ARGB PWM"
+        "link": ""
+    },
+    {
+        "name": "DeepCool CH370",
+        "manufacturer": "Deepcool",
+        "price": 4500,
+        "currency": "INR",
+        "type": "Micro-ATX Mini-Tower",
+        "form_factor": "Micro-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 428,
+                "width": 215,
+                "depth": 431
+            },
+            "material": "ABS, SPCC, Tempered Glass",
+            "motherboard_support": [
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 320,
+                "max_cpu_cooler_height": 165,
+                "max_psu_length": 160
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 3
+            },
+            "expansion_slots": 4,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360 or 280 or 240",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 0,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "PWM"
+                }
+            ],
+            "weight_kg": 5.3
         },
-        {
-          "location": "Rear",
-          "quantity": 2,
-          "size_mm": 120,
-          "type": "SickleFlow ARGB PWM"
+        "link": ""
+    },
+    {
+        "name": "Cooler Master MasterBox Q300L",
+        "manufacturer": "Cooler Master",
+        "price": 3800,
+        "currency": "INR",
+        "type": "Micro-ATX Mini-Tower",
+        "form_factor": "Micro-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 378,
+                "width": 230,
+                "depth": 387
+            },
+            "material": "Steel, Plastic, Acrylic",
+            "motherboard_support": [
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 360,
+                "max_cpu_cooler_height": 159,
+                "max_psu_length": 160
+            },
+            "storage_bays": {
+                "3.5_inch": 1,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 4,
+            "fan_support": {
+                "front_mm": "2 x 120 or 2 x 140",
+                "top_mm": "2 x 120",
+                "rear_mm": "1 x 120",
+                "bottom_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 0,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "Non-LED"
+                }
+            ],
+            "weight_kg": 3.7
         },
-        {
-          "location": "Bottom",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "SickleFlow ARGB PWM"
-        }
-      ],
-      "weight_kg": 24.7
-    }
-  },
-  {
-    "name": "DeepCool Morpheus",
-    "manufacturer": "Deepcool",
-    "price": 16000,
-    "currency": "INR",
-    "type": "Full-Tower",
-    "form_factor": "E-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 528,
-        "width": 250,
-        "depth": 551
-      },
-      "material": "ABS, SPCC, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 499,
-        "max_cpu_cooler_height": 195,
-        "max_psu_length": 180
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 3
-      },
-      "expansion_slots": 9,
-      "fan_support": {
-        "front_mm": "3 x 120 or 3 x 140 or 2 x 200",
-        "top_mm": "3 x 120 or 3 x 140 or 2 x 200",
-        "rear_mm": "1 x 120 or 1 x 140",
-        "side_mm": "3 x 120 or 3 x 140"
-      },
-      "radiator_support": {
-        "front_mm": "420",
-        "top_mm": "420",
-        "rear_mm": "140",
-        "side_mm": "420"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 4,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Side",
-          "quantity": 3,
-          "size_mm": 140,
-          "type": "FT14 ARGB"
-        }
-      ],
-      "weight_kg": 15.5
-    }
-  },
-  {
-    "name": "Antec Cannon",
-    "manufacturer": "Antec",
-    "price": 36000,
-    "currency": "INR",
-    "type": "Full-Tower",
-    "form_factor": "E-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 470,
-        "width": 261,
-        "depth": 604
-      },
-      "material": "Aluminium Alloy, Steel, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 385,
-        "max_cpu_cooler_height": 180,
-        "max_psu_length": 270
-      },
-      "storage_bays": {
-        "3.5_inch": 1,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 8,
-      "fan_support": {
-        "front_mm": "3 x 120",
-        "top_mm": "N/A",
-        "rear_mm": "3 x 120 or 2 x 140",
-        "bottom_mm": "N/A",
-        "side_mm": "3 x 120 or 2 x 140"
-      },
-      "radiator_support": {
-        "front_mm": "360",
-        "rear_mm": "360",
-        "side_mm": "360"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [],
-      "weight_kg": 10.0
-    }
-  },
-  {
-    "name": "Lian Li O11D EVO XL",
-    "manufacturer": "Lian Li",
-    "price": 21000,
-    "currency": "INR",
-    "type": "Full-Tower",
-    "form_factor": "E-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 531.9,
-        "width": 304,
-        "depth": 522
-      },
-      "material": "Aluminium, Steel, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 460,
-        "max_cpu_cooler_height": 167,
-        "max_psu_length": 220
-      },
-      "storage_bays": {
-        "3.5_inch": 4,
-        "2.5_inch": 7
-      },
-      "expansion_slots": 8,
-      "fan_support": {
-        "front_mm": "N/A",
-        "top_mm": "3 x 120 or 3 x 140",
-        "rear_mm": "2 x 120",
-        "bottom_mm": "3 x 120 or 3 x 140",
-        "side_mm": "3 x 120 or 3 x 140"
-      },
-      "radiator_support": {
-        "top_mm": "420 or 360",
-        "bottom_mm": "420 or 360",
-        "side_mm": "420 or 360"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 4,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [],
-      "weight_kg": 15.0
-    }
-  },
-  {
-    "name": "NZXT H6 Flow RGB",
-    "manufacturer": "NZXT",
-    "price": 9800,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 435,
-        "width": 287,
-        "depth": 415
-      },
-      "material": "SGCC Steel, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 365,
-        "max_cpu_cooler_height": 163,
-        "max_psu_length": 200
-      },
-      "storage_bays": {
-        "3.5_inch": 1,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120",
-        "top_mm": "2 x 140",
-        "rear_mm": "1 x 120",
-        "bottom_mm": "2 x 140"
-      },
-      "radiator_support": {
-        "top_mm": "360",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": false
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "F120 RGB Core (Angled)"
-        }
-      ],
-      "weight_kg": 9.4
-    }
-  },
-  {
-    "name": "Cooler Master Cosmos C700M",
-    "manufacturer": "Cooler Master",
-    "price": 41000,
-    "currency": "INR",
-    "type": "Full-Tower",
-    "form_factor": "E-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 651,
-        "width": 306,
-        "depth": 650
-      },
-      "material": "Steel, Curved Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 490,
-        "max_cpu_cooler_height": 198,
-        "max_psu_length": 320
-      },
-      "storage_bays": {
-        "3.5_inch": 5,
-        "2.5_inch": 4
-      },
-      "expansion_slots": 8,
-      "fan_support": {
-        "front_mm": "3 x 120 or 3 x 140",
-        "top_mm": "3 x 120 or 3 x 140",
-        "rear_mm": "1 x 120 or 1 x 140",
-        "bottom_mm": "2 x 120 or 2 x 140"
-      },
-      "radiator_support": {
-        "front_mm": "420",
-        "top_mm": "420",
-        "rear_mm": "140",
-        "bottom_mm": "280"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 4,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 140,
-          "type": "PWM"
+        "link": ""
+    },
+    {
+        "name": "Ant Esports ICE-100 Air Mini",
+        "manufacturer": "Ant Esports",
+        "price": 3500,
+        "currency": "INR",
+        "type": "Micro-ATX Mini-Tower",
+        "form_factor": "Micro-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 385,
+                "width": 275,
+                "depth": 350
+            },
+            "material": "Steel, Tempered Glass, Mesh",
+            "motherboard_support": [
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 340,
+                "max_cpu_cooler_height": 160,
+                "max_psu_length": 180
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 4,
+            "fan_support": {
+                "front_mm": "2 x 120",
+                "top_mm": "2 x 120",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "240",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 0,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 2,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                }
+            ],
+            "weight_kg": 4.5
         },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 140,
-          "type": "PWM"
-        }
-      ],
-      "weight_kg": 23.8
-    }
-  },
-  {
-    "name": "Ant Esports Crystal XL",
-    "manufacturer": "Ant Esports",
-    "price": 8999,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "E-ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 490,
-        "width": 230,
-        "depth": 450
-      },
-      "material": "Steel, Tempered Glass",
-      "motherboard_support": [
-        "E-ATX",
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 420,
-        "max_cpu_cooler_height": 180,
-        "max_psu_length": 220
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 4
-      },
-      "expansion_slots": 7,
-      "fan_support": {
-        "front_mm": "3 x 120 or 3 x 140",
-        "top_mm": "3 x 120 or 2 x 140",
-        "rear_mm": "1 x 120 or 1 x 140"
-      },
-      "radiator_support": {
-        "front_mm": "360",
-        "top_mm": "360",
-        "rear_mm": "120"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 2,
-        "usb_2_0_type_a": 2,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [
-        {
-          "location": "Front",
-          "quantity": 3,
-          "size_mm": 120,
-          "type": "ARGB"
+        "link": ""
+    },
+    {
+        "name": "Antec AX20",
+        "manufacturer": "Antec",
+        "price": 3200,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 451,
+                "width": 207,
+                "depth": 398
+            },
+            "material": "Steel, Plastic",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 270,
+                "max_cpu_cooler_height": 155,
+                "max_psu_length": 170
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120",
+                "top_mm": "2 x 120",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "240"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_2_0_type_a": 2,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "Fixed-Mode RGB"
+                }
+            ],
+            "weight_kg": 3.5
         },
-        {
-          "location": "Rear",
-          "quantity": 1,
-          "size_mm": 120,
-          "type": "ARGB"
-        }
-      ],
-      "weight_kg": 9.5
+        "link": ""
+    },
+    {
+        "name": "Lian Li Lancool II Mesh C",
+        "manufacturer": "Lian Li",
+        "price": 8500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 494,
+                "width": 229,
+                "depth": 478
+            },
+            "material": "Steel, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 384,
+                "max_cpu_cooler_height": 176,
+                "max_psu_length": 210
+            },
+            "storage_bays": {
+                "3.5_inch": 3,
+                "2.5_inch": 6
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360 or 280",
+                "top_mm": "240"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 2,
+                    "size_mm": 140,
+                    "type": "ARGB"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                }
+            ],
+            "weight_kg": 11.3
+        },
+        "link": ""
+    },
+    {
+        "name": "Hyte Y60",
+        "manufacturer": "Hyte",
+        "price": 14500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 471,
+                "width": 285,
+                "depth": 459
+            },
+            "material": "Steel, Tempered Glass, ABS",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 375,
+                "max_cpu_cooler_height": 160,
+                "max_psu_length": 235
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 4
+            },
+            "expansion_slots": 6,
+            "fan_support": {
+                "front_mm": "2 x 120 or 2 x 140",
+                "top_mm": "3 x 120",
+                "rear_mm": "1 x 120",
+                "bottom_mm": "2 x 120 or 2 x 140"
+            },
+            "radiator_support": {
+                "front_mm": "280",
+                "top_mm": "360",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [
+                {
+                    "location": "Bottom",
+                    "quantity": 2,
+                    "size_mm": 120,
+                    "type": "FE12"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "FE12"
+                }
+            ],
+            "weight_kg": 9.6
+        },
+        "link": ""
+    },
+    {
+        "name": "Corsair 3000D Airflow",
+        "manufacturer": "Corsair",
+        "price": 5500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 466,
+                "width": 230,
+                "depth": 462
+            },
+            "material": "Steel, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 360,
+                "max_cpu_cooler_height": 170,
+                "max_psu_length": 220
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360 or 280",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 0,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 2,
+                    "size_mm": 120,
+                    "type": "AirGuide"
+                }
+            ],
+            "weight_kg": 7.2
+        },
+        "link": ""
+    },
+    {
+        "name": "NZXT H6 Flow",
+        "manufacturer": "NZXT",
+        "price": 8500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 435,
+                "width": 287,
+                "depth": 415
+            },
+            "material": "SGCC Steel, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 365,
+                "max_cpu_cooler_height": 163,
+                "max_psu_length": 200
+            },
+            "storage_bays": {
+                "3.5_inch": 1,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120",
+                "top_mm": "2 x 140",
+                "rear_mm": "1 x 120",
+                "bottom_mm": "2 x 140"
+            },
+            "radiator_support": {
+                "top_mm": "360",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "F120Q (Angled)"
+                }
+            ],
+            "weight_kg": 9.4
+        },
+        "link": ""
+    },
+    {
+        "name": "DeepCool CC560",
+        "manufacturer": "Deepcool",
+        "price": 4200,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 477,
+                "width": 210,
+                "depth": 416
+            },
+            "material": "ABS, SPCC, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 370,
+                "max_cpu_cooler_height": 163,
+                "max_psu_length": 170
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 3
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_2_0_type_a": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "Fixed LED"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "Fixed LED"
+                }
+            ],
+            "weight_kg": 5.25
+        },
+        "link": ""
+    },
+    {
+        "name": "Cooler Master TD500 Mesh V2",
+        "manufacturer": "Cooler Master",
+        "price": 8200,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 500,
+                "width": 210,
+                "depth": 499
+            },
+            "material": "Steel, Mesh, Plastic, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 410,
+                "max_cpu_cooler_height": 165,
+                "max_psu_length": 200
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 3
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "3 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360 or 280",
+                "top_mm": "360 or 280",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "CF120 ARGB"
+                }
+            ],
+            "weight_kg": 6.95
+        },
+        "link": ""
+    },
+    {
+        "name": "Lian Li O11 Dynamic EVO",
+        "manufacturer": "Lian Li",
+        "price": 14500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 465,
+                "width": 285,
+                "depth": 459
+            },
+            "material": "Aluminium, Steel, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 426,
+                "max_cpu_cooler_height": 167,
+                "max_psu_length": 220
+            },
+            "storage_bays": {
+                "3.5_inch": 4,
+                "2.5_inch": 6
+            },
+            "expansion_slots": 8,
+            "fan_support": {
+                "front_mm": "N/A",
+                "top_mm": "3 x 120 or 2 x 140",
+                "rear_mm": "1 x 120",
+                "bottom_mm": "3 x 120 or 2 x 140",
+                "side_mm": "3 x 120 or 2 x 140"
+            },
+            "radiator_support": {
+                "top_mm": "360 or 280",
+                "bottom_mm": "360 or 280",
+                "side_mm": "360 or 280"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [],
+            "weight_kg": 12.7
+        },
+        "link": ""
+    },
+    {
+        "name": "NZXT H7 Flow",
+        "manufacturer": "NZXT",
+        "price": 9500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 505,
+                "width": 230,
+                "depth": 480
+            },
+            "material": "SGCC Steel, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 400,
+                "max_cpu_cooler_height": 185,
+                "max_psu_length": 200
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 6
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "3 x 120 or 2 x 140",
+                "rear_mm": "1 x 120 or 1 x 140"
+            },
+            "radiator_support": {
+                "front_mm": "360 or 280",
+                "top_mm": "360 or 280",
+                "rear_mm": "140"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "F120Q"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "F120Q"
+                }
+            ],
+            "weight_kg": 10.26
+        },
+        "link": ""
+    },
+    {
+        "name": "Corsair 5000D Airflow",
+        "manufacturer": "Corsair",
+        "price": 13500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 520,
+                "width": 245,
+                "depth": 520
+            },
+            "material": "Steel, Tempered Glass, Plastic",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 420,
+                "max_cpu_cooler_height": 170,
+                "max_psu_length": 225
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 4
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "3 x 120 or 2 x 140",
+                "rear_mm": "1 x 120",
+                "side_mm": "3 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360 or 280",
+                "top_mm": "360 or 280",
+                "rear_mm": "120",
+                "side_mm": "360"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "AirGuide"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "AirGuide"
+                }
+            ],
+            "weight_kg": 12.3
+        },
+        "link": ""
+    },
+    {
+        "name": "Hyte Y40",
+        "manufacturer": "Hyte",
+        "price": 11500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 472,
+                "width": 240,
+                "depth": 439
+            },
+            "material": "Steel, Tempered Glass, ABS",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 422,
+                "max_cpu_cooler_height": 183,
+                "max_psu_length": 224
+            },
+            "storage_bays": {
+                "3.5_inch": 1,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 4,
+            "fan_support": {
+                "front_mm": "2 x 120 or 2 x 140",
+                "top_mm": "3 x 120",
+                "rear_mm": "1 x 120",
+                "bottom_mm": "1 x 120 or 1 x 140"
+            },
+            "radiator_support": {
+                "front_mm": "280",
+                "top_mm": "360",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [
+                {
+                    "location": "Bottom",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "PWM"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "PWM"
+                }
+            ],
+            "weight_kg": 8.5
+        },
+        "link": ""
+    },
+    {
+        "name": "DeepCool Matrexx 55 Mesh ADD-RGB 4F",
+        "manufacturer": "Deepcool",
+        "price": 5200,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 479,
+                "width": 210,
+                "depth": 446
+            },
+            "material": "ABS, SPCC, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 370,
+                "max_cpu_cooler_height": 160,
+                "max_psu_length": 170
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 4
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_2_0_type_a": 2,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                }
+            ],
+            "weight_kg": 7.4
+        },
+        "link": ""
+    },
+    {
+        "name": "Lian Li Lancool III",
+        "manufacturer": "Lian Li",
+        "price": 13800,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 523,
+                "width": 238,
+                "depth": 526
+            },
+            "material": "Aluminium, Steel, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 435,
+                "max_cpu_cooler_height": 187,
+                "max_psu_length": 220
+            },
+            "storage_bays": {
+                "3.5_inch": 4,
+                "2.5_inch": 8
+            },
+            "expansion_slots": 8,
+            "fan_support": {
+                "front_mm": "3 x 120 or 3 x 140",
+                "top_mm": "3 x 120 or 3 x 140",
+                "rear_mm": "1 x 120 or 1 x 140",
+                "bottom_mm": "3 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360 or 420",
+                "top_mm": "360 or 420",
+                "bottom_mm": "360"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 140,
+                    "type": "PWM"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 140,
+                    "type": "PWM"
+                }
+            ],
+            "weight_kg": 14.1
+        },
+        "link": ""
+    },
+    {
+        "name": "Antec Performance 1 FT",
+        "manufacturer": "Antec",
+        "price": 12500,
+        "currency": "INR",
+        "type": "Full-Tower",
+        "form_factor": "E-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 522,
+                "width": 230,
+                "depth": 522
+            },
+            "material": "Steel, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 400,
+                "max_cpu_cooler_height": 175,
+                "max_psu_length": 245
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 3
+            },
+            "expansion_slots": 8,
+            "fan_support": {
+                "front_mm": "3 x 120 or 3 x 140",
+                "top_mm": "3 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "420",
+                "top_mm": "360",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 140,
+                    "type": "Storm T3 PWM"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "Storm T3 PWM"
+                }
+            ],
+            "weight_kg": 12.55
+        },
+        "link": ""
+    },
+    {
+        "name": "Cooler Master HAF 500",
+        "manufacturer": "Cooler Master",
+        "price": 9800,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 510,
+                "width": 224,
+                "depth": 516
+            },
+            "material": "Steel, Mesh, Plastic, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 410,
+                "max_cpu_cooler_height": 167,
+                "max_psu_length": 180
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140 or 2 x 200",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360 or 280",
+                "top_mm": "280 or 240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 2,
+                    "size_mm": 200,
+                    "type": "ARGB"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "SickleFlow PWM ARGB"
+                }
+            ],
+            "weight_kg": 9.5
+        },
+        "link": ""
+    },
+    {
+        "name": "Corsair iCUE 220T RGB Airflow",
+        "manufacturer": "Corsair",
+        "price": 7500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 450,
+                "width": 210,
+                "depth": 395
+            },
+            "material": "Steel, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 300,
+                "max_cpu_cooler_height": 160,
+                "max_psu_length": 180
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360 or 280",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 0,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "SP120 RGB PRO"
+                }
+            ],
+            "weight_kg": 6.5
+        },
+        "link": ""
+    },
+    {
+        "name": "Ant Esports Crystal 4K",
+        "manufacturer": "Ant Esports",
+        "price": 6500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 480,
+                "width": 210,
+                "depth": 440
+            },
+            "material": "Steel, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 360,
+                "max_cpu_cooler_height": 165,
+                "max_psu_length": 180
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 3
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_2_0_type_a": 2,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                }
+            ],
+            "weight_kg": 7.2
+        },
+        "link": ""
+    },
+    {
+        "name": "NZXT H9 Flow",
+        "manufacturer": "NZXT",
+        "price": 13500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 495,
+                "width": 290,
+                "depth": 466
+            },
+            "material": "SGCC Steel, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 435,
+                "max_cpu_cooler_height": 165,
+                "max_psu_length": 200
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 6
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "N/A",
+                "top_mm": "3 x 120 or 2 x 140",
+                "rear_mm": "1 x 120",
+                "bottom_mm": "3 x 120 or 2 x 140",
+                "side_mm": "3 x 120"
+            },
+            "radiator_support": {
+                "top_mm": "360",
+                "rear_mm": "120",
+                "bottom_mm": "360",
+                "side_mm": "360"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [
+                {
+                    "location": "Side",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "F120Q"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "F120Q"
+                }
+            ],
+            "weight_kg": 12.1
+        },
+        "link": ""
+    },
+    {
+        "name": "DeepCool CH560 Digital",
+        "manufacturer": "Deepcool",
+        "price": 7800,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 471,
+                "width": 230,
+                "depth": 458
+            },
+            "material": "ABS, SPCC, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 380,
+                "max_cpu_cooler_height": 175,
+                "max_psu_length": 170
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 3
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120 or 1 x 140"
+            },
+            "radiator_support": {
+                "front_mm": "360",
+                "top_mm": "360",
+                "rear_mm": "140"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 140,
+                    "type": "ARGB"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                }
+            ],
+            "weight_kg": 7.5
+        },
+        "link": ""
+    },
+    {
+        "name": "Antec NX292",
+        "manufacturer": "Antec",
+        "price": 3650,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 462,
+                "width": 215,
+                "depth": 406
+            },
+            "material": "Steel, Plastic, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 320,
+                "max_cpu_cooler_height": 160,
+                "max_psu_length": 165
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_2_0_type_a": 2,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "Fixed-Mode RGB"
+                }
+            ],
+            "weight_kg": 4.5
+        },
+        "link": ""
+    },
+    {
+        "name": "Cooler Master MasterBox K501L ARGB",
+        "manufacturer": "Cooler Master",
+        "price": 3999,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 499,
+                "width": 217,
+                "depth": 469
+            },
+            "material": "Steel, Mesh, Plastic, Acrylic",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 410,
+                "max_cpu_cooler_height": 165,
+                "max_psu_length": 180
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "3 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_2_0_type_a": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 2,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "Non-LED"
+                }
+            ],
+            "weight_kg": 6.2
+        },
+        "link": ""
+    },
+    {
+        "name": "Ant Esports 200 Air Mini",
+        "manufacturer": "Ant Esports",
+        "price": 2850,
+        "currency": "INR",
+        "type": "Micro-ATX Mini-Tower",
+        "form_factor": "Micro-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 390,
+                "width": 200,
+                "depth": 340
+            },
+            "material": "Steel, Mesh",
+            "motherboard_support": [
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 260,
+                "max_cpu_cooler_height": 160,
+                "max_psu_length": 160
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 1
+            },
+            "expansion_slots": 4,
+            "fan_support": {
+                "front_mm": "2 x 120",
+                "top_mm": "2 x 120",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_2_0_type_a": 2,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 2,
+                    "size_mm": 120,
+                    "type": "Fixed RGB"
+                }
+            ],
+            "weight_kg": 3.4
+        },
+        "link": ""
+    },
+    {
+        "name": "DeepCool Matrexx 40 3FS",
+        "manufacturer": "Deepcool",
+        "price": 3950,
+        "currency": "INR",
+        "type": "Micro-ATX Mini-Tower",
+        "form_factor": "Micro-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 431,
+                "width": 215,
+                "depth": 400
+            },
+            "material": "ABS, SPCC, Tempered Glass",
+            "motherboard_support": [
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 320,
+                "max_cpu_cooler_height": 165,
+                "max_psu_length": 160
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 4,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "280",
+                "top_mm": "280",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_2_0_type_a": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 2,
+                    "size_mm": 120,
+                    "type": "Tri-Color LED"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "Tri-Color LED"
+                }
+            ],
+            "weight_kg": 5.2
+        },
+        "link": ""
+    },
+    {
+        "name": "Antec AX61 Elite",
+        "manufacturer": "Antec",
+        "price": 3999,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 486,
+                "width": 210,
+                "depth": 405
+            },
+            "material": "Steel, Plastic, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 320,
+                "max_cpu_cooler_height": 160,
+                "max_psu_length": 165
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360",
+                "top_mm": "240"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_2_0_type_a": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                }
+            ],
+            "weight_kg": 5.0
+        },
+        "link": ""
+    },
+    {
+        "name": "Cooler Master CMP 510",
+        "manufacturer": "Cooler Master",
+        "price": 3950,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 463,
+                "width": 204,
+                "depth": 445
+            },
+            "material": "Steel, Plastic, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 350,
+                "max_cpu_cooler_height": 161,
+                "max_psu_length": 160
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "280",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_2_0_type_a": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                }
+            ],
+            "weight_kg": 5.1
+        },
+        "link": ""
+    },
+    {
+        "name": "Ant Esports 510 Air",
+        "manufacturer": "Ant Esports",
+        "price": 3999,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 470,
+                "width": 210,
+                "depth": 415
+            },
+            "material": "Steel, Mesh, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 340,
+                "max_cpu_cooler_height": 160,
+                "max_psu_length": 180
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "360",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_2_0_type_a": 2,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                }
+            ],
+            "weight_kg": 5.8
+        },
+        "link": ""
+    },
+    {
+        "name": "DeepCool Macube 110",
+        "manufacturer": "Deepcool",
+        "price": 3850,
+        "currency": "INR",
+        "type": "Micro-ATX Mini-Tower",
+        "form_factor": "Micro-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 431,
+                "width": 225,
+                "depth": 400
+            },
+            "material": "ABS, SPCC, Tempered Glass",
+            "motherboard_support": [
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 330,
+                "max_cpu_cooler_height": 165,
+                "max_psu_length": 160
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 4,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "280",
+                "top_mm": "280",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 0,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "DC Fan"
+                }
+            ],
+            "weight_kg": 6.2
+        },
+        "link": ""
+    },
+    {
+        "name": "Lian Li Lancool 205M Mesh",
+        "manufacturer": "Lian Li",
+        "price": 3999,
+        "currency": "INR",
+        "type": "Micro-ATX Mini-Tower",
+        "form_factor": "Micro-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 400,
+                "width": 210,
+                "depth": 415
+            },
+            "material": "Steel, Tempered Glass",
+            "motherboard_support": [
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 375,
+                "max_cpu_cooler_height": 160,
+                "max_psu_length": 180
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 4,
+            "fan_support": {
+                "front_mm": "2 x 120 or 2 x 140",
+                "top_mm": "2 x 120",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "240",
+                "top_mm": "240"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 0,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 2,
+                    "size_mm": 140,
+                    "type": "ARGB"
+                }
+            ],
+            "weight_kg": 6.0
+        },
+        "link": ""
+    },
+    {
+        "name": "Cooler Master MasterBox MB311L ARGB",
+        "manufacturer": "Cooler Master",
+        "price": 3950,
+        "currency": "INR",
+        "type": "Micro-ATX Mini-Tower",
+        "form_factor": "Micro-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 435.5,
+                "width": 217.5,
+                "depth": 410
+            },
+            "material": "Steel, Mesh, Plastic, Tempered Glass",
+            "motherboard_support": [
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 344,
+                "max_cpu_cooler_height": 166,
+                "max_psu_length": 140
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 4,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "280",
+                "top_mm": "240",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 0,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 2,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                }
+            ],
+            "weight_kg": 5.47
+        },
+        "link": ""
+    },
+    {
+        "name": "Antec DP301M",
+        "manufacturer": "Antec",
+        "price": 3750,
+        "currency": "INR",
+        "type": "Micro-ATX Mini-Tower",
+        "form_factor": "Micro-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 420,
+                "width": 210,
+                "depth": 402
+            },
+            "material": "Steel, Plastic, Tempered Glass",
+            "motherboard_support": [
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 360,
+                "max_cpu_cooler_height": 160,
+                "max_psu_length": 170
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 4,
+            "fan_support": {
+                "front_mm": "3 x 120 or 2 x 140",
+                "top_mm": "2 x 120 or 2 x 140",
+                "rear_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "280",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 0,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "Non-LED"
+                }
+            ],
+            "weight_kg": 4.9
+        },
+        "link": ""
+    },
+    {
+        "name": "Ant Esports Si26",
+        "manufacturer": "Ant Esports",
+        "price": 2200,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 428,
+                "width": 190,
+                "depth": 335
+            },
+            "material": "Steel, Plastic",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 265,
+                "max_cpu_cooler_height": 160,
+                "max_psu_length": 180
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "2 x 120",
+                "rear_mm": "1 x 120",
+                "side_mm": "1 x 120"
+            },
+            "radiator_support": {
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 1,
+                "usb_2_0_type_a": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "Non-LED"
+                }
+            ],
+            "weight_kg": 2.8
+        },
+        "link": ""
+    },
+    {
+        "name": "Lian Li O11 Vision",
+        "manufacturer": "Lian Li",
+        "price": 15500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 480,
+                "width": 304,
+                "depth": 464.5
+            },
+            "material": "Steel, Aluminium, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 455,
+                "max_cpu_cooler_height": 167,
+                "max_psu_length": 220
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 3
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "N/A",
+                "top_mm": "N/A",
+                "rear_mm": "2 x 120",
+                "bottom_mm": "3 x 120 or 2 x 140",
+                "side_mm": "3 x 120 or 2 x 140"
+            },
+            "radiator_support": {
+                "rear_mm": "240",
+                "bottom_mm": "360 or 280"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [],
+            "weight_kg": 11.6
+        },
+        "link": ""
+    },
+    {
+        "name": "Hyte Y70 Touch",
+        "manufacturer": "Hyte",
+        "price": 34999,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 470,
+                "width": 320,
+                "depth": 470
+            },
+            "material": "Steel, Tempered Glass, ABS",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 422,
+                "max_cpu_cooler_height": 180,
+                "max_psu_length": 235
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 4
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "N/A",
+                "top_mm": "3 x 120 or 2 x 140",
+                "rear_mm": "1 x 120 or 1 x 140",
+                "bottom_mm": "3 x 120 or 2 x 140",
+                "side_mm": "3 x 120 or 2 x 140"
+            },
+            "radiator_support": {
+                "top_mm": "360 or 280",
+                "rear_mm": "140",
+                "side_mm": "360 or 280"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [],
+            "weight_kg": 11.0
+        },
+        "link": ""
+    },
+    {
+        "name": "NZXT H9 Elite",
+        "manufacturer": "NZXT",
+        "price": 19999,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 495,
+                "width": 290,
+                "depth": 466
+            },
+            "material": "SGCC Steel, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 435,
+                "max_cpu_cooler_height": 165,
+                "max_psu_length": 200
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 6
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "N/A",
+                "top_mm": "3 x 120 or 2 x 140",
+                "rear_mm": "1 x 120",
+                "bottom_mm": "3 x 120 or 2 x 140",
+                "side_mm": "3 x 120"
+            },
+            "radiator_support": {
+                "top_mm": "360",
+                "rear_mm": "120",
+                "bottom_mm": "360",
+                "side_mm": "360"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [
+                {
+                    "location": "Side",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "F120 RGB Duo"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "F120Q"
+                }
+            ],
+            "weight_kg": 13.1
+        },
+        "link": ""
+    },
+    {
+        "name": "Corsair 7000D Airflow",
+        "manufacturer": "Corsair",
+        "price": 22500,
+        "currency": "INR",
+        "type": "Full-Tower",
+        "form_factor": "E-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 600,
+                "width": 248,
+                "depth": 550
+            },
+            "material": "Steel, Plastic, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 450,
+                "max_cpu_cooler_height": 190,
+                "max_psu_length": 225
+            },
+            "storage_bays": {
+                "3.5_inch": 6,
+                "2.5_inch": 4
+            },
+            "expansion_slots": 8,
+            "fan_support": {
+                "front_mm": "4 x 120 or 3 x 140",
+                "top_mm": "3 x 120 or 3 x 140",
+                "rear_mm": "1 x 120 or 1 x 140",
+                "side_mm": "4 x 120"
+            },
+            "radiator_support": {
+                "front_mm": "480 or 420",
+                "top_mm": "420 or 360",
+                "rear_mm": "140",
+                "side_mm": "480"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 4,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 2,
+                    "size_mm": 140,
+                    "type": "AirGuide"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 140,
+                    "type": "AirGuide"
+                }
+            ],
+            "weight_kg": 18.7
+        },
+        "link": ""
+    },
+    {
+        "name": "Cooler Master HAF 700 EVO",
+        "manufacturer": "Cooler Master",
+        "price": 38000,
+        "currency": "INR",
+        "type": "Full-Tower",
+        "form_factor": "E-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 626,
+                "width": 291,
+                "depth": 666
+            },
+            "material": "Steel, Plastic, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 490,
+                "max_cpu_cooler_height": 166,
+                "max_psu_length": 200
+            },
+            "storage_bays": {
+                "3.5_inch": 12,
+                "2.5_inch": 12
+            },
+            "expansion_slots": 8,
+            "fan_support": {
+                "front_mm": "2 x 200",
+                "top_mm": "2 x 200 or 3 x 140 or 6 x 120",
+                "rear_mm": "2 x 120",
+                "bottom_mm": "3 x 120 or 3 x 140",
+                "side_mm": "4 x 120 or 3 x 140"
+            },
+            "radiator_support": {
+                "front_mm": "N/A",
+                "top_mm": "420 or 360",
+                "rear_mm": "240",
+                "bottom_mm": "420",
+                "side_mm": "480"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 4,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 2,
+                    "size_mm": 200,
+                    "type": "SickleFlow ARGB PWM"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 2,
+                    "size_mm": 120,
+                    "type": "SickleFlow ARGB PWM"
+                },
+                {
+                    "location": "Bottom",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "SickleFlow ARGB PWM"
+                }
+            ],
+            "weight_kg": 24.7
+        },
+        "link": ""
+    },
+    {
+        "name": "DeepCool Morpheus",
+        "manufacturer": "Deepcool",
+        "price": 16000,
+        "currency": "INR",
+        "type": "Full-Tower",
+        "form_factor": "E-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 528,
+                "width": 250,
+                "depth": 551
+            },
+            "material": "ABS, SPCC, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 499,
+                "max_cpu_cooler_height": 195,
+                "max_psu_length": 180
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 3
+            },
+            "expansion_slots": 9,
+            "fan_support": {
+                "front_mm": "3 x 120 or 3 x 140 or 2 x 200",
+                "top_mm": "3 x 120 or 3 x 140 or 2 x 200",
+                "rear_mm": "1 x 120 or 1 x 140",
+                "side_mm": "3 x 120 or 3 x 140"
+            },
+            "radiator_support": {
+                "front_mm": "420",
+                "top_mm": "420",
+                "rear_mm": "140",
+                "side_mm": "420"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 4,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Side",
+                    "quantity": 3,
+                    "size_mm": 140,
+                    "type": "FT14 ARGB"
+                }
+            ],
+            "weight_kg": 15.5
+        },
+        "link": ""
+    },
+    {
+        "name": "Antec Cannon",
+        "manufacturer": "Antec",
+        "price": 36000,
+        "currency": "INR",
+        "type": "Full-Tower",
+        "form_factor": "E-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 470,
+                "width": 261,
+                "depth": 604
+            },
+            "material": "Aluminium Alloy, Steel, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 385,
+                "max_cpu_cooler_height": 180,
+                "max_psu_length": 270
+            },
+            "storage_bays": {
+                "3.5_inch": 1,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 8,
+            "fan_support": {
+                "front_mm": "3 x 120",
+                "top_mm": "N/A",
+                "rear_mm": "3 x 120 or 2 x 140",
+                "bottom_mm": "N/A",
+                "side_mm": "3 x 120 or 2 x 140"
+            },
+            "radiator_support": {
+                "front_mm": "360",
+                "rear_mm": "360",
+                "side_mm": "360"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [],
+            "weight_kg": 10.0
+        },
+        "link": ""
+    },
+    {
+        "name": "Lian Li O11D EVO XL",
+        "manufacturer": "Lian Li",
+        "price": 21000,
+        "currency": "INR",
+        "type": "Full-Tower",
+        "form_factor": "E-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 531.9,
+                "width": 304,
+                "depth": 522
+            },
+            "material": "Aluminium, Steel, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 460,
+                "max_cpu_cooler_height": 167,
+                "max_psu_length": 220
+            },
+            "storage_bays": {
+                "3.5_inch": 4,
+                "2.5_inch": 7
+            },
+            "expansion_slots": 8,
+            "fan_support": {
+                "front_mm": "N/A",
+                "top_mm": "3 x 120 or 3 x 140",
+                "rear_mm": "2 x 120",
+                "bottom_mm": "3 x 120 or 3 x 140",
+                "side_mm": "3 x 120 or 3 x 140"
+            },
+            "radiator_support": {
+                "top_mm": "420 or 360",
+                "bottom_mm": "420 or 360",
+                "side_mm": "420 or 360"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 4,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [],
+            "weight_kg": 15.0
+        },
+        "link": ""
+    },
+    {
+        "name": "NZXT H6 Flow RGB",
+        "manufacturer": "NZXT",
+        "price": 9800,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 435,
+                "width": 287,
+                "depth": 415
+            },
+            "material": "SGCC Steel, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 365,
+                "max_cpu_cooler_height": 163,
+                "max_psu_length": 200
+            },
+            "storage_bays": {
+                "3.5_inch": 1,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120",
+                "top_mm": "2 x 140",
+                "rear_mm": "1 x 120",
+                "bottom_mm": "2 x 140"
+            },
+            "radiator_support": {
+                "top_mm": "360",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": false
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "F120 RGB Core (Angled)"
+                }
+            ],
+            "weight_kg": 9.4
+        },
+        "link": ""
+    },
+    {
+        "name": "Cooler Master Cosmos C700M",
+        "manufacturer": "Cooler Master",
+        "price": 41000,
+        "currency": "INR",
+        "type": "Full-Tower",
+        "form_factor": "E-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 651,
+                "width": 306,
+                "depth": 650
+            },
+            "material": "Steel, Curved Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 490,
+                "max_cpu_cooler_height": 198,
+                "max_psu_length": 320
+            },
+            "storage_bays": {
+                "3.5_inch": 5,
+                "2.5_inch": 4
+            },
+            "expansion_slots": 8,
+            "fan_support": {
+                "front_mm": "3 x 120 or 3 x 140",
+                "top_mm": "3 x 120 or 3 x 140",
+                "rear_mm": "1 x 120 or 1 x 140",
+                "bottom_mm": "2 x 120 or 2 x 140"
+            },
+            "radiator_support": {
+                "front_mm": "420",
+                "top_mm": "420",
+                "rear_mm": "140",
+                "bottom_mm": "280"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 4,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 140,
+                    "type": "PWM"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 140,
+                    "type": "PWM"
+                }
+            ],
+            "weight_kg": 23.8
+        },
+        "link": ""
+    },
+    {
+        "name": "Ant Esports Crystal XL",
+        "manufacturer": "Ant Esports",
+        "price": 8999,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "E-ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 490,
+                "width": 230,
+                "depth": 450
+            },
+            "material": "Steel, Tempered Glass",
+            "motherboard_support": [
+                "E-ATX",
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 420,
+                "max_cpu_cooler_height": 180,
+                "max_psu_length": 220
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 4
+            },
+            "expansion_slots": 7,
+            "fan_support": {
+                "front_mm": "3 x 120 or 3 x 140",
+                "top_mm": "3 x 120 or 2 x 140",
+                "rear_mm": "1 x 120 or 1 x 140"
+            },
+            "radiator_support": {
+                "front_mm": "360",
+                "top_mm": "360",
+                "rear_mm": "120"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 2,
+                "usb_2_0_type_a": 2,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [
+                {
+                    "location": "Front",
+                    "quantity": 3,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                },
+                {
+                    "location": "Rear",
+                    "quantity": 1,
+                    "size_mm": 120,
+                    "type": "ARGB"
+                }
+            ],
+            "weight_kg": 9.5
+        },
+        "link": ""
+    },
+    {
+        "name": "Corsair iCUE LINK 6500X",
+        "manufacturer": "Corsair",
+        "price": 16500,
+        "currency": "INR",
+        "type": "Mid-Tower",
+        "form_factor": "ATX",
+        "specifications": {
+            "dimensions_mm": {
+                "height": 496,
+                "width": 328,
+                "depth": 481
+            },
+            "material": "Steel, Tempered Glass",
+            "motherboard_support": [
+                "ATX",
+                "Micro-ATX",
+                "Mini-ITX"
+            ],
+            "clearances_mm": {
+                "max_gpu_length": 400,
+                "max_cpu_cooler_height": 190,
+                "max_psu_length": 225
+            },
+            "storage_bays": {
+                "3.5_inch": 2,
+                "2.5_inch": 2
+            },
+            "expansion_slots": 8,
+            "fan_support": {
+                "front_mm": "N/A",
+                "top_mm": "3 x 120 or 2 x 140",
+                "rear_mm": "1 x 120 or 1 x 140",
+                "bottom_mm": "3 x 120 or 2 x 140",
+                "side_mm": "3 x 120"
+            },
+            "radiator_support": {
+                "top_mm": "360",
+                "rear_mm": "140",
+                "bottom_mm": "360",
+                "side_mm": "360"
+            },
+            "front_panel_io": {
+                "usb_3_0_type_a": 4,
+                "usb_3_1_type_c": 1,
+                "headphone_mic_jack": 1,
+                "power_button": true,
+                "reset_button": true
+            },
+            "included_fans": [],
+            "weight_kg": 14.3
+        },
+        "link": ""
     }
-  },
-  {
-    "name": "Corsair iCUE LINK 6500X",
-    "manufacturer": "Corsair",
-    "price": 16500,
-    "currency": "INR",
-    "type": "Mid-Tower",
-    "form_factor": "ATX",
-    "specifications": {
-      "dimensions_mm": {
-        "height": 496,
-        "width": 328,
-        "depth": 481
-      },
-      "material": "Steel, Tempered Glass",
-      "motherboard_support": [
-        "ATX",
-        "Micro-ATX",
-        "Mini-ITX"
-      ],
-      "clearances_mm": {
-        "max_gpu_length": 400,
-        "max_cpu_cooler_height": 190,
-        "max_psu_length": 225
-      },
-      "storage_bays": {
-        "3.5_inch": 2,
-        "2.5_inch": 2
-      },
-      "expansion_slots": 8,
-      "fan_support": {
-        "front_mm": "N/A",
-        "top_mm": "3 x 120 or 2 x 140",
-        "rear_mm": "1 x 120 or 1 x 140",
-        "bottom_mm": "3 x 120 or 2 x 140",
-        "side_mm": "3 x 120"
-      },
-      "radiator_support": {
-        "top_mm": "360",
-        "rear_mm": "140",
-        "bottom_mm": "360",
-        "side_mm": "360"
-      },
-      "front_panel_io": {
-        "usb_3_0_type_a": 4,
-        "usb_3_1_type_c": 1,
-        "headphone_mic_jack": 1,
-        "power_button": true,
-        "reset_button": true
-      },
-      "included_fans": [],
-      "weight_kg": 14.3
-    }
-  }
 ]

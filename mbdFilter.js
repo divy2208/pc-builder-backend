@@ -2,7 +2,7 @@
 const motherboardList = require('./mbd_db.json');
 const proportionRules = require('./proportion.json');
 
-const proportionFlex = 50; // percentage flexibility
+const proportionFlex = 20; // percentage flexibility
 
 // --- ADDITION: Chipset priority rules based on CPU family ---
 const chipsetPriorities = {

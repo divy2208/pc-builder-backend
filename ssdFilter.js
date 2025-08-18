@@ -35,11 +35,17 @@ function getTopSSD(useCase, budget) {
 
     console.log(` → Found ${eligible.length} SSD(s) within budget & Gen 4+`);
 
-    const sorted = eligible.sort((a, b) => {
-        if (b.CapacityGB === a.CapacityGB) {
-            return (b.WriteSpeedMBps || 0) - (a.WriteSpeedMBps || 0);
-        }
-        return b.CapacityGB - a.CapacityGB;
+    // --- NEW ADDITION: Filter for the highest capacity first ---
+    const maxCapacityInList = Math.max(...eligible.map(ssd => ssd.CapacityGB));
+    console.log(` → Highest available SSD capacity in budget: ${maxCapacityInList}GB.`);
+
+    const highestCapacitySSDs = eligible.filter(ssd => ssd.CapacityGB === maxCapacityInList);
+    console.log(` → Refined list to ${highestCapacitySSDs.length} SSD(s) with the highest capacity.`);
+    // --- END NEW ADDITION ---
+
+    // Now sort by write speed only (since all are same capacity here)
+    const sorted = highestCapacitySSDs.sort((a, b) => {
+        return (b.WriteSpeedMBps || 0) - (a.WriteSpeedMBps || 0);
     });
 
     const selectedSsd = sorted[0] || null;
@@ -47,7 +53,7 @@ function getTopSSD(useCase, budget) {
     if (selectedSsd) {
         console.log(` → Selected SSD: ${selectedSsd.Name} (${selectedSsd.CapacityGB}GB / ₹${selectedSsd.Price})`);
     } else {
-        console.warn(" ⚠️ No suitable SSD found.");
+        console.warn(" ⚠️ No suitable SSD found after filtering.");
     }
 
     return selectedSsd;

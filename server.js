@@ -24,8 +24,6 @@ const cabinetData = require('./cabinet_db.json');
 const gpuData = require('./gpu_db.json');
 
 
-
-
 const app = express();
 
 const PORT = process.env.PORT || 3001;
@@ -228,6 +226,8 @@ app.post('/api/generate-build', (req, res) => {
         const cabinet = getTopCabinet(useCase, budget, build);
         build.cabinet = cabinet;
     }
+
+
 
     console.log("\n====================== FINAL BUILDS ======================\n");
 

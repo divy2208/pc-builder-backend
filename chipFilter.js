@@ -2,7 +2,7 @@
 const cpuList = require('./cpu_db.json');
 const proportionRules = require('./proportion.json');
 
-const proportionFlex = 5; // in percent — flexibility margin applied only to CPU budget, NOT total budget
+const proportionFlex = 20; // in percent — flexibility margin applied only to CPU budget, NOT total budget
 
 /**
  * Main logic to filter CPUs using pure proportion rules (no tiering).
