@@ -28,7 +28,7 @@ const app = express();
 
 const PORT = process.env.PORT || 3001;
 const allowedOrigins = [
-  'https://pc-builder-frontend.pages.dev',
+  'https://pcbuildguru.vercel.app',
   'https://www.pcbuildguru.com',
   'http://localhost:3000' // for local development
 ];
